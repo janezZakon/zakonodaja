@@ -6,6 +6,13 @@ pisrs_id: ZAKO4701
 npb: 20
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 25. in 26. člen
 ---
 
 # Zakon o davku na dodano vrednost (ZDDV-1)
@@ -34,6 +41,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Zakon o spremembah in dopolnitvah Zakona o davčnem potrjevanju računov – ZDavPR-B (Uradni list RS, št. 40/23 z dne 3. 4. 2023),
 > - Zakon o spremembah in dopolnitvah Zakona o davku na dodano vrednost – ZDDV-1N (Uradni list RS, št. 122/23 z dne 5. 12. 2023),
 > - Zakon o spremembah in dopolnitvah Zakona o davku na dodano vrednost – ZDDV-1O (Uradni list RS, št. 104/24 z dne 10. 12. 2024).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 25. in 26. člen.
 
 ---
 
@@ -3837,7 +3846,7 @@ Ta zakon začne veljati naslednji dan po objavi v Uradnem listu Republike Sloven
 
 **SEZNAM DOBAV BLAGA IN STORITEV, ZA KATERE SE UPORABLJA NIŽJA STOPNJA DDV**
 
-(1) Hrana (vključno s pijačo, razen alkoholnih pijač in pijač z dodanim sladkorjem ali sladili ter pripravkov za pripravo pijač z dodanim sladkorjem ali sladili) za ljudi in živali; žive živali, semena, rastline in primesi, ki so (običajno) namenjene za pripravo hrane; izdelki, ki se (običajno) uporabljajo kot dodatki k hrani ali kot njen nadomestek;
+(1) Hrana (vključno s pijačo, razen alkoholnih pijač in pijač z dodanim sladkorjem ali sladili ter pripravkov za pripravo pijač z dodanim sladkorjem ali sladili) za ljudi in živali, razen pšenična moka, kruh, testenine, goveje meso, svinjsko meso, piščančje meso, mleko, jogurt, poltrdi polmastni siri, maslo, jajca, sveže sadje in zelenjava, sončnično olje, beli sladkor, izdelki, ki so prilagojeni specifičnim zdravstvenim, presnovnim ali fiziološkim potrebam posameznika, zaradi katerih ta potrebuje posebna živila za preprečevanje zdravstvenih težav; žive živali, semena, rastline in primesi, ki so (običajno) namenjene za pripravo hrane; izdelki, ki se (običajno) uporabljajo kot dodatki k hrani ali kot njen nadomestek;
 
 (2) dobava vode;
 
@@ -3863,7 +3872,7 @@ Ta zakon začne veljati naslednji dan po objavi v Uradnem listu Republike Sloven
 
 (11) stanovanja, stanovanjski in drugi objekti, namenjeni za trajno bivanje, ter deli teh objektov, če so del socialne politike, vključno z gradnjo, obnovo in popravili le-teh; obnova in popravila zasebnih stanovanj, razen materialov, ki so bistveni del vrednosti dobave;
 
-(12) živali za pitanje, semena, sadike, gnojila živalskega ali rastlinskega izvora, fitofarmacevtska sredstva, dovoljena v ekološki pridelavi, biotična sredstva za varstvo rastlin ter storitve, ki so namenjene izključno uporabi v kmetijstvu, gozdarstvu in ribištvu; do vključno 31. decembra 2031 tudi mineralna in kemična gnojila ter kemična fitofarmacevtska sredstva;
+(12) živali za pitanje, fitofarmacevtska sredstva, dovoljena v ekološki pridelavi, biotična sredstva za varstvo rastlin ter storitve, ki so namenjene izključno uporabi v kmetijstvu, gozdarstvu in ribištvu; do vključno 31. decembra 2031 tudi mineralna in kemična gnojila ter kemična fitofarmacevtska sredstva;
 
 (13) dajanje nastanitvenih zmogljivosti v najem v hotelih in podobnih nastanitvenih obratih, vključno z nastanitvenimi zmogljivostmi v domovih in drugih nastanitvenih obratih ter oddajanje prostorov za šotore, prikolice in podobne premične objekte;
 
@@ -3979,4 +3988,9 @@ Predmeti iz tarifne oznake 9706 00 00, ki so stari več kot 100 let, razen umetn
 
 (1) Dobava, vključno s knjižnično izposojo, knjig, časopisov in periodičnih publikacij na fizičnih nosilcih ali dobavljenih elektronsko ali oboje (vključno z brošurami, letaki in podobnim gradivom, otroškimi slikanicami, knjigami za risanje ali pobarvankami, glasbenimi deli, tiskanimi ali v rokopisu, zemljevidi in hidrografskih ali podobnih kartami), razen gradiv, ki so v celoti ali v pretežnem delu namenjena oglaševanju oziroma jih v celoti ali v pretežnem delu tvorijo video vsebine ali avdio glasbene vsebine;
 
-(2) dobava tipizirane gasilske opreme, in sicer gasilskih vozil, posebne zaščitne in reševalne opreme ter orodij za opravljanje nalog gasilstva, običajno namenjene za opravljanje operativnih nalog gasilstva, ki se dobavlja prostovoljnim gasilskim društvom, gasilskim zvezam in poklicnim gasilskim enotam, organiziranim kot javni zavodi.
+(2) dobava tipizirane gasilske opreme, in sicer gasilskih vozil, posebne zaščitne in reševalne opreme ter orodij za opravljanje nalog gasilstva, običajno namenjene za opravljanje operativnih nalog gasilstva, ki se dobavlja prostovoljnim gasilskim društvom, gasilskim zvezam in poklicnim gasilskim enotam, organiziranim kot javni zavodi;
+
+(3) pšenična moka, kruh, testenine, goveje meso, svinjsko meso, piščančje meso, mleko, jogurt, poltrdi polmastni siri, maslo, jajca, sveže sadje in zelenjava, sončnično olje, beli sladkor, izdelki, ki so prilagojeni specifičnim zdravstvenim, presnovnim ali fiziološkim potrebam posameznika, zaradi katerih ta potrebuje posebna živila za preprečevanje zdravstvenih težav;
+
+(4) semena, sadike, gnojila živalskega ali rastlinskega izvora.
+

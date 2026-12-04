@@ -6,6 +6,13 @@ pisrs_id: ZAKO4697
 npb: 36
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 2., 3. in 4. člen
 ---
 
 # Zakon o dohodnini (ZDoh-2)
@@ -49,6 +56,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Zakon o spremembah in dopolnitvah Zakona o dohodnini – ZDoh-2AB (Uradni list RS, št. 104/24 z dne 10. 12. 2024),
 > - Zakon o začasni zaščiti razseljenih oseb - ZZZRO-1 (Uradni list RS, št. 22/25 z dne 4. 4. 2025),
 > - Zakon o individualnih naložbenih računih - ZINR (Uradni list RS, št. 40/25 z dne 4. 6. 2025).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 2., 3. in 4. člen.
 
 ---
 
@@ -876,65 +885,41 @@ Za dohodek iz dejavnosti se šteje dohodek, dosežen z neodvisnim samostojnim op
 
 (3) Zavezanec lahko pri ugotavljanju davčne osnove davčnega leta upošteva normirane odhodke v višini, določeni v 59. členu tega zakona, če priglasi ugotavljanje davčne osnove z upoštevanjem dejanskih prihodkov in normiranih odhodkov v skladu z zakonom, ki ureja davčni postopek, in pod naslednjimi pogoji:
 
-- če v davčnem letu pred tem davčnim letom, njegovi prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, ne presegajo 30.000 eurov, ali
+- če v davčnem letu pred tem davčnim letom, njegovi prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, ne presegajo 70.000 eurov, ali
 
-- če v davčnem letu pred tem davčnim letom njegovi prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, ne presegajo 60.000 eurov in je bil zavezanec v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev,
+- če v davčnem letu pred tem davčnim letom njegovi prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, ne presegajo 150.000 eurov in je bil zavezanec v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj pet mesecev,
 
 in ni z drugimi določbami tega člena ali zakonom drugače določeno.
 
-(4) Ne glede na tretji odstavek tega člena, lahko zavezanec, ki je na novo začel z opravljanjem dejavnosti, pri ugotavljanju davčne osnove v prvem davčnem letu in v drugem davčnem letu, če je začel z opravljanjem dejavnosti v zadnjih šestih mesecih prvega davčnega leta, priglasi upoštevanje normiranih odhodkov v višini, določeni v 59. členu tega zakona.
+(4) Ne glede na tretji odstavek tega člena lahko zavezanec, ki je na novo začel z opravljanjem dejavnosti, pri ugotavljanju davčne osnove v prvem davčnem letu in v drugem davčnem letu, če je začel z opravljanjem dejavnosti v zadnjih šestih mesecih prvega davčnega leta, priglasi upoštevanje normiranih odhodkov v višini, določeni v 59. členu tega zakona.
 
 (5) Za posamezno kmetijsko in dopolnilno dejavnost se sme v okviru kmečkega gospodinjstva kot zavezanec priglasiti en sam nosilec dejavnosti.
 
-(6) Ne glede na tretji odstavek tega člena, lahko zavezanec iz drugega odstavka 47. člena tega zakona pri ugotavljanju davčne osnove naslednjega davčnega leta upošteva normirane odhodke v višini, določeni v 59. členu tega zakona, če priglasi ugotavljanje davčne osnove z upoštevanjem dejanskih prihodkov in normiranih odhodkov v skladu z zakonom, ki ureja davčni postopek, in njegovi prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, v davčnem letu pred tem davčnim letom, ne presegajo 60.000 eurov na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodarstva, v skladu z zakonom, ki ureja obvezno pokojninsko in invalidsko zavarovanje.
+(6) Ne glede na tretji odstavek tega člena lahko zavezanec iz drugega odstavka 47. člena tega zakona pri ugotavljanju davčne osnove naslednjega davčnega leta upošteva normirane odhodke v višini, določeni v 59. členu tega zakona, če priglasi ugotavljanje davčne osnove z upoštevanjem dejanskih prihodkov in normiranih odhodkov v skladu z zakonom, ki ureja davčni postopek, in njegovi prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, v davčnem letu pred tem davčnim letom, ne presegajo 150.000 eurov na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodarstva v skladu z zakonom, ki ureja obvezno pokojninsko in invalidsko zavarovanje.
 
-(7) Ne glede na šesti odstavek tega člena, lahko zavezanec, ki je na novo priglasil ugotavljanje davčne osnove po drugem odstavku 47. člena tega zakona, pri ugotavljanju davčne osnove v prvem in drugem davčnem letu, priglasi upoštevanje normiranih odhodkov v višini, določeni v 59. členu tega zakona.
+(7) Ne glede na šesti odstavek tega člena lahko zavezanec, ki je na novo priglasil ugotavljanje davčne osnove po drugem odstavku 47. člena tega zakona, pri ugotavljanju davčne osnove v prvem in drugem davčnem letu priglasi upoštevanje normiranih odhodkov v višini, določeni v 59. členu tega zakona.
 
-(8) Za potrebe določanja višine prihodkov iz tretjega in šestega odstavka tega člena se ne šteje, da je zavezanec na novo začel opravljati dejavnost, če je v 18. mesecih pred priglasitvijo ugotavljanja davčne osnove na podlagi dejanskih prihodkov in normiranih odhodkov:
+(8) Za del podjetja po tem členu se šteje celota sredstev in obveznosti, ki je s poslovno organizacijskega vidika sposobna samostojno poslovati.
 
-1. ponovno začel opravljati dejavnost, če je prenehal opravljati dejavnost v šestih mesecih pred ponovnim začetkom opravljanja dejavnosti;
+(9) Zavezanec mora v roku, določenim z zakonom, ki ureja davčni postopek, davčni organ obvestiti o prenehanju ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov. Obvestilo učinkuje od začetka davčnega leta, za katero je davčni zavezanec obvestil davčni organ.
 
-2. ustanovil družbo, zavod ali primerljivo osebo po tujem pravu;
+(10) Zavezanec, ki davčnemu organu predloži obvestilo iz devetega odstavka tega člena, mora za davčno leto ugotavljati davčno osnovo na podlagi dejanskih prihodkov in odhodkov in voditi ustrezne poslovne knjige, evidence in poslovno poročilo, ki jih je dolžan voditi za ugotavljanje davčne osnove na podlagi dejanskih prihodkov in odhodkov.
 
-3. prišlo do preoblikovanja zavezanca s prenosom dela podjetja na družbo, s pridobitvijo lastniškega deleža, ali fizično osebo, ki opravlja dejavnost, ali
+(11) Zavezanec mora ugotavljati prihodke iz tretjega ali šestega odstavka tega člena tudi za vsako naslednje davčno leto, za katero želi še naprej ugotavljati davčno osnovo z upoštevanjem dejanskih prihodkov in normiranih odhodkov.
 
-4. začel opravljati dejavnost na podlagi prenosa podjetja ali dela podjetja od druge osebe.
+(12) Ne glede na deseti odstavek tega člena mora zavezanec za davčno leto ugotavljati davčno osnovo na podlagi dejanskih prihodkov in odhodkov in voditi ustrezne poslovne knjige, evidence in poslovno poročilo, ki jih je dolžan voditi za ugotavljanje davčne osnove na podlagi dejanskih prihodkov in odhodkov, če povprečje prihodkov iz dejavnosti, ugotovljenih po pravilih o računovodenju, dveh zaporednih predhodnih let presega:
 
-(9) V prihodke po tretjem in šestem odstavku tega člena se štejejo:
+- 150.000 eurov in je bil v teh dveh predhodnih letih v posameznem letu v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj pet mesecev,
 
-1. v primerih iz osmega odstavka tega člena tudi:
+- 70.000 eurov in v teh dveh predhodnih letih v posameznem letu v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, ni bil obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj pet mesecev,
 
-    - prihodki zavezanca, doseženi pred prenehanjem opravljanja dejavnosti,
+- 110.000 eurov in ne izpolnjuje pogojev iz prve in druge alineje tega odstavka,
 
-    - prihodki družbe, zavoda ali primerljive osebe po tujem pravu,
+- 150.000 eurov na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodinjstva, če je zavezanec iz šestega odstavka tega člena.
 
-    - prihodki osebe, ki je prevzela del podjetja zavezanca, in
+(13) Zavezanec, ki ugotavlja davčno osnovo z upoštevanjem normiranih odhodkov, za davčno leto v davčnem obračunu razkrije znesek prihodkov, ugotovljenih po pravilih o računovodenju, ki so doseženi s posamezno povezano osebo ali z delodajalcem, s katerim je v delovnem razmerju na podlagi pogodbe o zaposlitvi.
 
-    - prihodki osebe, ki je prenesla podjetje ali del podjetja na zavezanca,
-
-doseženi v obdobju iz tretjega in šestega odstavka tega člena, pri čemer se upoštevajo prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, ter
-
-2. prihodki iz dejavnosti povezanih oseb, razen če zavezanec dokaže, da glavni ali eden od glavnih razlogov za shemo poslovanja ni izpolnjevanje pogojev za ugotavljanje davčne osnove z upoštevanjem normiranih odhodkov.
-
-(10) Za del podjetja po tem členu se šteje celota sredstev in obveznosti, ki je s poslovno organizacijskega vidika sposobna samostojno poslovati.
-
-(11) Zavezanec mora v roku, določenim z zakonom, ki ureja davčni postopek, davčni organ obvestiti o prenehanju ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov. Obvestilo učinkuje od začetka davčnega leta, za katero je davčni zavezanec obvestil davčni organ.
-
-(12) Zavezanec, ki davčnemu organu predloži obvestilo iz enajstega odstavka tega člena, mora za davčno leto ugotavljati davčno osnovo na podlagi dejanskih prihodkov in odhodkov in voditi ustrezne poslovne knjige, evidence in poslovno poročilo, ki jih je dolžan voditi za ugotavljanje davčne osnove na podlagi dejanskih prihodkov in odhodkov.
-
-(13) Zavezanec mora ugotavljati prihodke iz tretjega ali šestega odstavka tega člena tudi za vsako naslednje davčno leto, za katero želi še naprej ugotavljati davčno osnovo z upoštevanjem dejanskih prihodkov in normiranih odhodkov.
-
-(14) Ne glede na dvanajsti odstavek tega člena mora zavezanec za davčno leto ugotavljati davčno osnovo na podlagi dejanskih prihodkov in odhodkov in voditi ustrezne poslovne knjige, evidence in poslovno poročilo, ki jih je dolžan voditi za ugotavljanje davčne osnove na podlagi dejanskih prihodkov in odhodkov, če povprečje prihodkov iz dejavnosti, ugotovljenih po pravilih o računovodenju, dveh zaporednih predhodnih let presega:
-
-- 60.000 eurov in je bil v teh dveh predhodnih letih v posameznem letu v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev,
-
-- 30.000 eurov in v teh dveh predhodnih letih v posameznem letu v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, ni bil obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev,
-
-- 45.000 eurov in ne izpolnjuje pogojev iz prve in druge alineje tega odstavka,
-
-- 60.000 eurov na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodinjstva, če je zavezanec iz šestega odstavka tega člena.
-
-(15) Zavezanec, ki ugotavlja davčno osnovo z upoštevanjem normiranih odhodkov, za davčno leto v davčnem obračunu razkrije znesek prihodkov, ugotovljenih po pravilih o računovodenju, ki so doseženi s posamezno povezano osebo ali z delodajalcem, s katerim je v delovnem razmerju na podlagi pogodbe o zaposlitvi.
+(14) Šteje se, da je zavezanec v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve neprekinjeno za polni delovni čas vsaj pet mesecev, če je bil obvezno zavarovan na podlagi samozaposlitve v skupnem trajanju najmanj 41 % minimalnega letnega sklada ur polnega zavarovalnega časa samozaposlenega.
 
 ##### 49. člen (upoštevanje prihodkov in odhodkov)
 
@@ -1068,26 +1053,28 @@ Stroški, ki se nanašajo izključno na zavezanca po tem poglavju, se priznajo p
 
 ##### 59. člen (normirani odhodki)
 
-(1) Pri ugotavljanju davčne osnove zavezanca iz tretjega in četrtega odstavka 48. člena tega zakona se upoštevajo normirani odhodki, če je bil zavezanec v davčnem letu, za katero se ugotavlja davčna osnova, v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev, v naslednji višini:
+(1) Pri ugotavljanju davčne osnove zavezanca iz tretjega in četrtega odstavka 48. člena tega zakona se upoštevajo normirani odhodki, če je bil zavezanec v davčnem letu, za katero se ugotavlja davčna osnova, v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj pet mesecev, v naslednji višini:
 
 <table>
 <tr><td colspan="2">Če znašajo prihodki iz dejavnosti, za leto, za katero se ugotavlja davčna osnova, v eurih</td><td colspan="3" rowspan="2">% prihodkov</td></tr>
 <tr><td>nad</td><td>do</td></tr>
-<tr><td></td><td>60.000</td><td>80 %</td><td></td><td></td></tr>
-<tr><td>60.000</td><td></td><td>0 %</td><td>nad</td><td>60.000</td></tr>
+<tr><td></td><td>100.000</td><td>80 %</td><td></td><td></td></tr>
+<tr><td>100.000</td><td>120.000</td><td>70 %</td><td>nad</td><td>100.000</td></tr>
+<tr><td>120.000</td><td>150.000</td><td>40 %</td><td>nad</td><td>120.000</td></tr>
+<tr><td>150.000</td><td></td><td>0 %</td><td>nad</td><td>150.000</td></tr>
 </table>
 
-(2) Če v davčnem letu, za katero se ugotavlja davčna osnova, zavezanec v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, ni bil obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev, se pri ugotavljanju davčne osnove zavezanca iz tretjega in četrtega odstavka 48. člena tega zakona upoštevajo normirani odhodki v naslednji višini:
+(2) Če v davčnem letu, za katero se ugotavlja davčna osnova, zavezanec v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, ni bil obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj pet mesecev, se pri ugotavljanju davčne osnove zavezanca iz tretjega in četrtega odstavka 48. člena tega zakona upoštevajo normirani odhodki v naslednji višini:
 
 <table>
 <tr><td colspan="2">Če znašajo prihodki iz dejavnosti, za leto, za katero se ugotavlja davčna osnova, v eurih</td><td colspan="3" rowspan="2">% prihodkov</td></tr>
 <tr><td>nad</td><td>do</td></tr>
-<tr><td></td><td>12.500</td><td>80 %</td><td></td><td></td></tr>
-<tr><td>12.500</td><td>30.000</td><td>40 %</td><td>nad</td><td>12.500</td></tr>
-<tr><td>30.000</td><td></td><td>0 %</td><td>nad</td><td>30.000</td></tr>
+<tr><td></td><td>50.000</td><td>80 %</td><td></td><td></td></tr>
+<tr><td>50.000</td><td>70.000</td><td>70 %</td><td>nad</td><td>50.000</td></tr>
+<tr><td>70.000</td><td></td><td>0 %</td><td>nad</td><td>70.000</td></tr>
 </table>
 
-(3) Ne glede na prvi in drugi odstavek tega člena se za zavezance iz šestega odstavka 48. člena tega zakona upoštevajo normirani odhodki v višini 80 % prihodkov, vendar ne več kot 48.000 eurov na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodinjstva.
+(3) Ne glede na prvi in drugi odstavek tega člena se za zavezance iz šestega odstavka 48. člena tega zakona upoštevajo normirani odhodki v višini 80 % prihodkov, vendar ne več kot 120.000 eurov na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodinjstva.
 
 ##### 60. člen (izguba)
 
@@ -2447,7 +2434,14 @@ Akontacija dohodnine od dohodka iz dejavnosti, razen davčnega odtegljaja iz 68.
 
 ##### 135.č člen (stopnja dohodnine od dohodka iz oddajanja premoženja v najem)
 
-Od dohodka iz oddajanja premoženja v najem se dohodnina izračuna in plača od davčne osnove, ugotovljene v skladu z določbami III.5.1. poglavja tega zakona, po stopnji 25 % in se šteje kot dokončni davek.
+(1) Od dohodka iz oddajanja premoženja v najem se dohodnina izračuna in plača od davčne osnove, ugotovljene v skladu z določbami III.5.1. poglavja tega zakona, po stopnji 15 % in se šteje kot dokončni davek.
+
+(2) Ne glede na prejšnji odstavek stopnja dohodnine od dohodka iz oddajanja premoženja v najem znaša 5 %, če je dohodek dosežen z oddajanjem stanovanja ali stanovanjske hiše v najem:
+
+- rezidentu, ki v skladu s 114. členom tega zakona vzdržuje vsaj enega otroka do dopolnjenega 18. leta starosti ter s tem otrokom v tej nepremičnini dejansko biva in ima v njej prijavljeno stalno prebivališče, ali
+
+- rezidentu do dopolnjenega 30. leta starosti, ki v tej nepremičnini dejansko biva in ima v njej prijavljeno stalno prebivališče.
+
 
 ##### 135.d člen (izračun in plačilo dohodnine od dohodka iz oddajanja premoženja v najem)
 

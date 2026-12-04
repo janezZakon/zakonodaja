@@ -6,6 +6,13 @@ pisrs_id: ZAKO213
 npb: 42
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 37. in 38. člen
 ---
 
 # Zakon o zdravstvenem varstvu in zdravstvenem zavarovanju (ZZVZZ)
@@ -56,6 +63,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Zakon o spremembah in dopolnitvah Zakona o zdravstvenem varstvu in zdravstvenem zavarovanju – ZZVZZ-T (Uradni list RS, št. 78/23 z dne 19. 7. 2023),
 > - Zakon o dolgotrajni oskrbi – ZDOsk-1 (Uradni list RS, št. 84/23 z dne 2. 8. 2023),
 > - Zakon o spremembah in dopolnitvah Zakona o zdravstveni dejavnosti - ZZDej-N (Uradni list RS, št. 32/25 z dne 6. 5. 2025).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 37. in 38. člen.
 
 ---
 
@@ -1753,7 +1762,7 @@ Za postopek, v katerem se odloča o pravicah iz obveznega zdravstvenega zavarova
 
 ###### 86. člen
 
-Zavod ima pravico zahtevati povrnitev povzročene škode od zavarovalnice, pri kateri ima tisti, ki je s prometnim sredstvom povzročil okvaro zdravja ali smrt zavarovane osebe, sklenjeno obvezno avtomobilsko zavarovanje. V vseh drugih primerih pa ima Zavod pravico zahtevati povrnitev škode od tistega, ki je namenoma ali iz malomarnosti povzročil okvaro zdravja ali smrt zavarovane osebe.
+Zavod ima pravico zahtevati povrnitev povzročene škode od zavarovalnice, pri kateri ima tisti, ki je s prometnim sredstvom povzročil okvaro zdravja ali smrt zavarovane osebe, sklenjeno obvezno avtomobilsko zavarovanje. V vseh drugih primerih pa ima Zavod pravico zahtevati povrnitev škode od tistega, ki je namenoma ali iz hude malomarnosti povzročil okvaro zdravja ali smrt zavarovane osebe.
 
 Za škodo, ki jo povzroči v primerih iz prejšnjega odstavka delavec pri delu ali v zvezi z delom, je odgovoren delodajalec.
 
@@ -1761,7 +1770,9 @@ Povrnitev povzročene škode iz prejšnjega odstavka ima Zavod pravico zahtevati
 
 ###### 87. člen
 
-Zavod ima pravico zahtevati, da povzročeno škodo povrne delodajalec, če je bolezen, poškodba ali smrt zavarovane osebe posledica tega, ker niso bili izvedeni ustrezni higiensko-sanitarni ukrepi, ukrepi varstva pri delu ali drugi ukrepi, predpisani ali odrejeni za varnost ljudi.
+Zavod ima pravico zahtevati povrnitev povzročene škode od delodajalca, če je namenoma ali iz hude malomarnosti opustil izvajanje higiensko sanitarnih ukrepov, ukrepov za varnost in zdravje pri delu ali drugih ukrepov, predpisanih ali odrejenih za varnost ljudi in ima ta opustitev za posledico bolezen, poškodbo ali smrt zavarovane osebe.
+
+Zavod lahko od delodajalca zahteva povrnitev povzročene škode, ki je nastala zaradi opustitve izvajanja ukrepov iz prvega odstavka iz hude malomarnosti, največ v višini 20-kratnika najnižje pokojninske osnove. Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.
 
 Zavod ima pravico zahtevati, da povzročeno škodo povrne delodajalec tudi, če nastane škoda zaradi tega, ker je bilo delovno razmerje sklenjeno brez predpisanega zdravstvenega pregleda z osebo, ki zdravstveno ni bila sposobna za opravljanje določenih del oziroma nalog, kar se je pozneje ugotovilo z zdravstvenim pregledom.
 

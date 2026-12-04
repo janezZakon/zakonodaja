@@ -6,6 +6,13 @@ pisrs_id: ZAKO8819
 npb: 2
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 22. in 23. člen
 ---
 
 # Zakon o dolgotrajni oskrbi (ZDOsk-1)
@@ -16,6 +23,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Zakon o dolgotrajni oskrbi - ZDOsk-1 (Uradni list RS, št. 84/23 z dne 2. 8. 2023),
 > - Zakon o spremembah in dopolnitvah Zakona o dolgotrajni oskrbi - ZDOsk-1A (Uradni list RS, št. 112/24 z dne 27. 12. 2024),
 > - Zakon o spremembah in dopolnitvah Zakona o dolgotrajni oskrbi - ZDOsk-1B (Uradni list RS, št. 44/25 z dne 20. 6. 2025).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 22. in 23. člen.
 
 ---
 
@@ -1067,11 +1076,11 @@ ZZZS pripravi letno poročilo v skladu s predpisi, ki urejajo javne finance in r
 
 #### 55. člen (zavezanci za plačilo prispevka za DO)
 
-(1) Zavezanci za plačilo prispevka za DO so zavezanci za plačevanje zdravstvenega prispevka za zavarovanje za primer bolezni in poškodbe izven dela ter zdravstvenega prispevka, ki se plačuje od dohodkov iz drugega pravnega razmerja ter iz naslova dejavnosti, ki se opravlja kot postranski poklic, po predpisih, ki urejajo obvezno zdravstveno zavarovanje ali drugih predpisih.
+(1) Zavezanci za plačilo prispevka za DO so zavezanci za plačevanje zdravstvenega prispevka za zavarovanje za primer bolezni in poškodbe izven dela ter zdravstvenega prispevka, ki se plačuje od dohodkov iz drugega pravnega razmerja, po predpisih, ki urejajo obvezno zdravstveno zavarovanje ali drugih predpisih.
 
 (2) Zavezanci za plačilo prispevka za DO so tudi zavarovane osebe za DO, ki niso zavarovanci za DO na podlagi tega zakona.
 
-(3) Ne glede na prvi odstavek tega člena je zavezanec za plačilo prispevka za DO za zavarovanca za DO na podlagi tega zakona, ki je zavarovanec za obvezno zdravstveno zavarovanje za primer bolezni in poškodbe izven dela na podlagi 10. točke prvega odstavka 15. člena Zakona o zdravstvenem varstvu in zdravstvenem zavarovanju (Uradni list RS, št. 72/06 – uradno prečiščeno besedilo, 114/06 – ZUTPG, 91/07, 76/08, 62/10 – ZUPJS, 87/11, 40/12 – ZUJF, 21/13 – ZUTD-A, 91/13, 99/13 – ZUPJS-C, 99/13 – ZSVarPre-C, 111/13 – ZMEPIZ-1, 95/14 – ZUJF-C, 47/15 – ZZSDT, 61/17 – ZUPŠ, 64/17 – ZZDej-K, 36/19, 189/20 – ZFRO, 51/21, 159/21, 196/21 – ZDOsk, 15/22, 43/22, 100/22 – ZNUZSZS, 141/22 – ZNUNBZ in 40/23 – ZČmIS-1; v nadaljnjem besedilu: ZZVZZ), zavarovanec za DO sam.
+(3) Ne glede na prvi odstavek tega člena se od pokojnin prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje. Zavod za pokojninsko in invalidsko zavarovanje Slovenije nima obveznosti obračunavanja, odtegovanja ali poročanja o tem prispevku.
 
 #### 56. člen (prispevek za DO)
 
@@ -1095,11 +1104,13 @@ ZZZS pripravi letno poročilo v skladu s predpisi, ki urejajo javne finance in r
 
 plačuje prispevek za obvezno zavarovanje za DO po stopnji 2 odstotka.
 
-(4) Prispevek za obvezno zavarovanje za DO se plačuje od osnove, od katere se plačuje zdravstveni prispevek za zavarovanje za primer bolezni in poškodbe izven dela, in osnove, od katere se plačuje zdravstveni prispevek po predpisih, ki urejajo obvezno zdravstveno zavarovanje ali drugih predpisih, po katerih se plačuje od dohodkov zavarovanca iz drugega pravnega razmerja ter iz naslova dejavnosti, ki se opravlja kot postranski poklic.
+(4) Zavarovanci, za katere je že plačan prispevek za obvezno zavarovanje za DO za posamezen mesec v skupni višini po stopnji 2 odstotka, prispevka za DO od dohodkov iz drugega pravnega razmerja ne plačajo.
 
-(5) Prispevek za obvezno zavarovanje za DO se za zavarovane osebe, za katere se zdravstveni prispevek za zavarovanje za primer bolezni in poškodbe izven dela po predpisih, ki urejajo obvezno zdravstveno zavarovanje ali drugih predpisih, ne plačuje, plačuje od osnove v višini 25 odstotkov zadnje znane povprečne letne bruto plače zaposlenih v Republiki Sloveniji, preračunane na mesec.
+(5) Prispevek za obvezno zavarovanje za DO se plačuje od osnove, od katere se plačuje zdravstveni prispevek za zavarovanje za primer bolezni in poškodbe izven dela, in osnove, od katere se plačuje zdravstveni prispevek po predpisih, ki urejajo obvezno zdravstveno zavarovanje ali drugih predpisih, po katerih se plačuje od dohodkov zavarovanca iz drugega pravnega razmerja.
 
-(6) Prispevka za obvezno zavarovanje za DO se ne plačuje za zavarovane osebe za DO, ki so na podlagi zakona, ki ureja obvezno zdravstveno zavarovanje, zavarovane kot družinski člani zavarovanca, in sicer za:
+(6) Prispevek za obvezno zavarovanje za DO se za zavarovane osebe, za katere se zdravstveni prispevek za zavarovanje za primer bolezni in poškodbe izven dela po predpisih, ki urejajo obvezno zdravstveno zavarovanje ali drugih predpisih, ne plačuje, plačuje od osnove v višini 25 odstotkov zadnje znane povprečne letne bruto plače zaposlenih v Republiki Sloveniji, preračunane na mesec.
+
+(7) Prispevka za obvezno zavarovanje za DO se ne plačuje za zavarovane osebe za DO, ki so na podlagi zakona, ki ureja obvezno zdravstveno zavarovanje, zavarovane kot družinski člani zavarovanca, in sicer za:
 
 - otroke (zavarovančeve otroke in otroke, ki so z odločbo pristojnega organa nameščeni v družino z namenom posvojitve),
 
@@ -1109,17 +1120,17 @@ plačuje prispevek za obvezno zavarovanje za DO po stopnji 2 odstotka.
 
 Ne glede na prejšnji stavek se prispevek za obvezno zavarovanje za DO plača, če zavarovane osebe prejmejo dohodek iz drugega pravnega razmerja ali opravljanja začasnega in občasnega dela, ki se po zakonu, ki ureja dohodnino, šteje za dohodek in ni oproščen plačila dohodnine ali ni drug dohodek po zakonu, ki ureja dohodnino.
 
-(7) Prispevek za obvezno zavarovanje za DO se plačuje ZZZS.
+(8) Prispevek za obvezno zavarovanje za DO se plačuje ZZZS.
 
-(8) Prispevek za obvezno zavarovanje za DO se pobira v istem postopku ter na isti način, kot je določen za pobiranje prispevkov za obvezno zdravstveno zavarovanje za zavarovane osebe na podlagi ZZVZZ. Če se prispevek za obvezno zdravstveno zavarovanje ne pobira, se prispevek za obvezno zavarovanje za DO pobira mesečno, po postopku, kot se pobira prispevek za obvezno zdravstveno zavarovanje za zavarovance iz 20. točke prvega odstavka 15. člena ZZVZZ. V postopku pobiranja prispevka za obvezno zavarovanje za DO se smiselno uporabljajo tudi določbe o razkritju podatkov, ki se štejejo za davčno tajnost in materialne določbe posebnega zakona, ki ureja plačevanje obveznih zdravstvenih prispevkov. Prispevka za obvezno zavarovanje za DO v postopkih, ki se začnejo na zahtevo stranke, ni mogoče odpisati, delno odpisati ali dovoliti odloga plačila oziroma plačila v obrokih.
+(9) Prispevek za obvezno zavarovanje za DO se pobira v istem postopku ter na isti način, kot je določen za pobiranje prispevkov za obvezno zdravstveno zavarovanje za zavarovane osebe na podlagi ZZVZZ. Če se prispevek za obvezno zdravstveno zavarovanje ne pobira, se prispevek za obvezno zavarovanje za DO pobira mesečno, po postopku, kot se pobira prispevek za obvezno zdravstveno zavarovanje za zavarovance iz 20. točke prvega odstavka 15. člena ZZVZZ. V postopku pobiranja prispevka za obvezno zavarovanje za DO se smiselno uporabljajo tudi določbe o razkritju podatkov, ki se štejejo za davčno tajnost in materialne določbe posebnega zakona, ki ureja plačevanje obveznih zdravstvenih prispevkov. Prispevka za obvezno zavarovanje za DO v postopkih, ki se začnejo na zahtevo stranke, ni mogoče odpisati, delno odpisati ali dovoliti odloga plačila oziroma plačila v obrokih.
 
-(9) Fizična oseba lahko zahteva na podlagi 21. člena Zakona o davčnem postopku (Uradni list RS, št. 13/11 – uradno prečiščeno besedilo, 32/12, 94/12, 101/13 – ZDavNepr, 111/13, 22/14 – odl. US, 25/14 – ZFU, 40/14 – ZIN-B, 90/14, 91/15, 63/16, 69/17, 13/18 – ZJF-H, 36/19, 66/19, 145/20 – odl. US, 203/20 – ZIUPOPDVE, 39/22 – ZFU-A, 52/22 – odl. US, 87/22 – odl. US in 163/22) razkritje podatkov pri davčnem organu o plačanih prispevkih za DO, ki jih je zanj plačal oziroma jih je dolžan plačati njegov delodajalec ali druga oseba.
+(10) Fizična oseba lahko zahteva na podlagi 21. člena Zakona o davčnem postopku (Uradni list RS, št. 13/11 – uradno prečiščeno besedilo, 32/12, 94/12, 101/13 – ZDavNepr, 111/13, 22/14 – odl. US, 25/14 – ZFU, 40/14 – ZIN-B, 90/14, 91/15, 63/16, 69/17, 13/18 – ZJF-H, 36/19, 66/19, 145/20 – odl. US, 203/20 – ZIUPOPDVE, 39/22 – ZFU-A, 52/22 – odl. US, 87/22 – odl. US in 163/22) razkritje podatkov pri davčnem organu o plačanih prispevkih za DO, ki jih je zanj plačal oziroma jih je dolžan plačati njegov delodajalec ali druga oseba.
 
-(10) Ne glede na četrti odstavek tega člena se prispevki za zavarovance iz 10. točke prvega odstavka 15. člena ZZVZZ plačujejo od osnove iz drugega odstavka 53. člena ZZVZZ, pri čemer se ne uporablja peti odstavek 53. člena ZZVZZ.
+(11) Ne glede na četrti odstavek tega člena se prispevki za zavarovance iz 10. točke prvega odstavka 15. člena ZZVZZ plačujejo od osnove iz drugega odstavka 53. člena ZZVZZ, pri čemer se ne uporablja peti odstavek 53. člena ZZVZZ.
 
-(11) Ne glede na prejšnji odstavek se prispevki ne plačujejo za otroke, pastorke, vnuke in druge otroke brez staršev, ki so kot prejemniki družinske pokojnine zavarovanci iz 10. točke prvega odstavka 15. člena ZZVZZ, razen če prejmejo dohodek iz drugega pravnega razmerja ali opravljanja začasnega in občasnega dela, ki se po zakonu, ki ureja dohodnino, šteje za dohodek in ni oproščen plačila dohodnine ali ni drug dohodek po zakonu, ki ureja dohodnino.
+(12) Ne glede na prejšnji odstavek se prispevki ne plačujejo za otroke, pastorke, vnuke in druge otroke brez staršev, ki so kot prejemniki družinske pokojnine zavarovanci iz 10. točke prvega odstavka 15. člena ZZVZZ, razen če prejmejo dohodek iz drugega pravnega razmerja ali opravljanja začasnega in občasnega dela, ki se po zakonu, ki ureja dohodnino, šteje za dohodek in ni oproščen plačila dohodnine ali ni drug dohodek po zakonu, ki ureja dohodnino.
 
-(12) Prispevki, ki jih pobira ZZZS neposredno od zavarovanih oseb, se plačajo na podlagi polletnega obračuna za obdobje od januarja do junija in od julija do decembra, in sicer najpozneje do 15. dne tekočega meseca za preteklo obračunsko obdobje.
+(13) Prispevki, ki jih pobira ZZZS neposredno od zavarovanih oseb, se plačajo na podlagi polletnega obračuna za obdobje od januarja do junija in od julija do decembra, in sicer najpozneje do 15. dne tekočega meseca za preteklo obračunsko obdobje.
 
 #### 56.a člen (pravica do plačila prispevka za obvezno zavarovanje za DO)
 

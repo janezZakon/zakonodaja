@@ -6,6 +6,13 @@ pisrs_id: ZAKO5944
 npb: 14
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 24. člen
 ---
 
 # Zakon o delovnih razmerjih (ZDR-1)
@@ -29,6 +36,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Zakon o spremembah in dopolnitvah Zakona o delovnih razmerjih – ZDR-1D (Uradni list RS, št. 114/23 z dne 15. 11. 2023),
 > - Zakon o interventnih ukrepih na področju zdravstva, dela in sociale ter z zdravstvom povezanih vsebin – ZIUZDS (Uradni list RS, št. 136/23 z dne 30. 12. 2023),
 > - Zakon o spremembah in dopolnitvah Zakona o urejanju trga dela – ZUTD-I (Uradni list RS, št. 70/25 z dne 19. 9. 2025).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 24. člen.
 
 ---
 
@@ -1423,6 +1432,18 @@ brez soglasja sveta delavcev ali delavcev, ki so ga izvolili, ali sindikata, če
 (1) Pogodba o zaposlitvi preneha veljati po samem zakonu, ko je delavcu vročena odločba o ugotovljeni invalidnosti I. kategorije ali o pridobitvi pravice do invalidske pokojnine postala pravnomočna.
 
 (2) Pogodba o zaposlitvi, ki jo sklene tujec ali oseba brez državljanstva, preneha veljati po samem zakonu z dnem prenehanja veljavnosti enotnega dovoljenja, kot ga določa zakon, ki ureja vstop in prebivanje tujcev, in dovoljenja za sezonsko delo, kot ga določa zakon, ki ureja zaposlovanje, samozaposlovanje in delo tujcev.
+
+##### 119.a člen (prenehanje pogodbe o zaposlitvi s pridobitvijo pravice do starostne pokojnine in možnost nadaljevanja delovnega razmerja ali sklenitve novega)
+
+(1) Pogodba o zaposlitvi preneha veljati po samem zakonu z dnem, ko delavec izpolni pogoje za pridobitev pravice do starostne pokojnine na podlagi tretjega ali četrtega odstavka 27. člena ZPIZ-2.
+
+(2) Delodajalec lahko z namenom ugotavljanja izpolnjevanja pogojev iz prejšnjega odstavka pridobi podatke iz zbirk Zavoda za pokojninsko in invalidsko zavarovanje Slovenije.
+
+(3) Najpozneje 90 dni pred dnevom izpolnitve pogojev za pridobitev pravice do starostne pokojnine lahko delavec pisno predlaga nadaljevanje delovnega razmerja po izpolnitvi pogojev za pridobitev pravice do starostne pokojnine brez prekinitve, spremembo pogodbe o zaposlitvi ali sklenitev nove pogodbe o zaposlitvi v skladu z 49. členom tega zakona.
+
+(4) Delodajalec mu najpozneje v 30 dneh od prejema pisnega predloga pisno sporoči svojo odločitev, pri čemer se lahko s predlogom strinja, delavcu pošlje predlog spremembe pogodbe o zaposlitvi, novo pogodbo o zaposlitvi ob upoštevanju ustrezne zaposlitve iz petega odstavka 91. člena tega zakona ali navede utemeljene razloge, zaradi katerih nadaljevanju delovnega razmerja nasprotuje. Če delodajalec ne odgovori v roku iz prejšnjega stavka, se šteje, da se delovno razmerje nadaljuje brez prekinitve pod enakimi pogoji.
+
+(5) V zvezi z odločitvijo delodajalca lahko delavec v 30 dneh od pisnega odgovora delodajalca zahteva sodno varstvo pred pristojnim delovnim sodiščem.
 
 ## III. PRAVICE, OBVEZNOSTI IN ODGOVORNOSTI IZ DELOVNEGA RAZMERJA
 

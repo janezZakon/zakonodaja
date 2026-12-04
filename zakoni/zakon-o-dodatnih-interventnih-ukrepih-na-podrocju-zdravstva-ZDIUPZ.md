@@ -6,6 +6,13 @@ pisrs_id: ZAKO9338
 npb: 1
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 35. in 36. člen
 ---
 
 # Zakon o dodatnih interventnih ukrepih na področju zdravstva (ZDIUPZ)
@@ -16,6 +23,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Zakon o dodatnih interventnih ukrepih na področju zdravstva - ZDIUPZ (Uradni list RS, št. 111/25 z dne 26. 12. 2025),
 > - Zakon o spremembah in dopolnitvah Zakona o dodatnih interventnih ukrepih na področju zdravstva - ZDIUPZ-A (Uradni list RS, št. 34/26 z dne 6. 3. 2026),
 > - Popravek Zakona o spremembah in dopolnitvah Zakona o dodatnih interventnih ukrepih na področju zdravstva (ZDIUPZ-A) (Uradni list RS, št. 37/26 z dne 9. 3. 2026).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 35. in 36. člen.
 
 ---
 
@@ -85,29 +94,23 @@ V 37. členu se v prvem odstavku za besedo »kakovosti« dodata vejica in besedi
 
 (2) Ne glede na prejšnji odstavek v primeru, če okoliščino, da nek pravni subjekt zdravstvene storitve ali zdravstveno dejavnost opravlja brez dovoljenja za opravljanje zdravstvene dejavnosti, ugotovi drug pristojni organ, o tem nemudoma obvesti ministrstvo, pristojno za zdravje, in organe iz prve, druge in tretje alineje prejšnjega odstavka.
 
-#### 7. člen (mreža službe nujne medicinske pomoči in pogodbeno sodelovanje)
+#### 7. člen (mreža službe nujne medicinske pomoči)
 
 (1) Ne glede na prvi odstavek 5. člena ZZDej mrežo službe nujne medicinske pomoči, upoštevajoč merila iz drugega odstavka 4. člena ZZDej, na predlog ministra, pristojnega za zdravje, določi Vlada Republike Slovenije in jo objavi tudi na osrednjem spletnem mestu organov državne uprave, neodvisno od določitve mreže javne zdravstvene službe.
 
 (2) Ne glede na peti odstavek 5. člena ZZDej mrežo službe nujne medicinske pomoči zagotavlja Republika Slovenija, tudi kadar se ta zagotavlja v obliki satelitskega urgentnega centra in dežurnih mest.
 
-(3) Ne glede na osmi odstavek 5. člena ZZDej lahko javni zavod za namen celostne zdravstvene obravnave in boljše dostopnosti do zdravstvenih storitev, kadar tega ne more zagotavljati v sodelovanju z drugim javnim zavodom, kar izkaže z dokazilom o izvedenem preverjanju možnosti takšnega sodelovanja, pogodbeno sodeluje tudi na način sklenitve pogodbe o medsebojnem sodelovanju, ki jo v skladu s pravili obligacijskega prava za največ 12 mesecev zaradi nemotenega zagotavljanja celostne zdravstvene obravnave sklene z izvajalcem zdravstvene dejavnosti, ki opravlja naslednjo vrsto zdravstvene dejavnosti:
+(3) **(črtan)**
 
-- zobotehnika,
+(4) **(črtan)**
 
-- laboratorijska dejavnost ali
+(5) **(črtan)**
 
-- ortotika in protetika.
+(6) **(črtan)**
 
-(4) Ne glede na osmi odstavek 5. člena ZZDejlahko za namen nemotenega izobraževalnega procesa in celostne zdravstvene obravnave javni zavod sklene pogodbo o zaposlitvi s krajšim delovnim časom, vključno z dopolnilnim delom, tudi z zdravnikom ali zobozdravnikom, ki na medicinski fakulteti pridobi naziv visokošolskega učitelja ter na tej fakulteti izvaja pedagoško obveznost v skladu z zakonom, ki ureja visoko šolstvo, in ni zaposlen v okviru mreže javne zdravstvene službe, pri čemer nabor zdravstvenih storitev, ki jih, upoštevajoč njihovo naravo, zahtevnost in kompleksnost, lahko opravlja tak zdravnik oziroma zobozdravnik, določi minister, pristojen za zdravje.
+(7) **(črtan)**
 
-(5) Ne glede na osmi odstavek 5. člena ZZDej lahko javni zavod za namen celostne zdravstvene obravnave in boljše dostopnosti do zdravstvenih storitev, kadar tega ne more zagotavljati v sodelovanju z drugim javnim zavodom, kar izkaže z dokazilom o izvedenem preverjanju možnosti takšnega sodelovanja, pogodbeno sodeluje tudi na način sklenitve pogodbe o medsebojnem sodelovanju z izvajalcem zdravstvene dejavnosti, ki opravlja dejavnost reševalnih prevozov (nenujni reševalni prevozi s spremljevalcem, sanitetni prevozi pacientov na oziroma z dialize ali ostali sanitetni prevozi pacientov), ki jo sklene v skladu s pravili obligacijskega prava, in sicer za največ tri mesece z možnostjo podaljšanja, če so tudi po izteku trimesečnega obdobja še vedno izpolnjeni pogoji iz tega odstavka.
-
-(6) Glede višine plačila na podlagi pogodbe iz tretjega, četrtega in petega odstavka tega člena se smiselno uporabi četrti odstavek 53.c člena ZZDej, pri čemer velja, da lahko javni zavod plača izvajanje posamezne vrste zdravstvene dejavnosti ali vrste zdravstvenih storitev drugemu izvajalcu zdravstvene dejavnosti največ do višine, do katere je upravičen, če bi te storitve opravil sam na podlagi pogodbe o financiranju zdravstvene dejavnosti, oziroma do višine, ki jo določa cenik Zavoda za zdravstveno zavarovanje Slovenije. Javni zavod vodi evidenco o sklenjenih pogodbah iz tretjega, četrtega in petega odstavka tega člena in o tem poroča svetu zavoda in ministrstvu, pristojnemu za zdravje, v skladu s 53.c členom ZZDej.
-
-(7) Ukrepa iz četrtega in petega odstavka tega člena veljata do 31. decembra 2026.
-
-(8) Ne glede na enajsti odstavek 5. člena ZZDej se lahko tudi drugi javni zdravstveni zavod, ki dejavnost opravlja na celotnem ozemlju Republike Slovenije, pod pogoji iz sedmega in osmega odstavka 5. člena ZZDej povezuje tudi izven območja posamezne zdravstvene regije.
+(8) **(črtan)**
 
 #### 8. člen (služba nujne medicinske pomoči)
 
@@ -527,11 +530,7 @@ pri čemer se za znesek izplačila posameznemu javnemu zdravstvenemu zavodu upo�
 
 (2) Ukrep iz tega člena velja do 31. decembra 2027.
 
-#### 32. člen (izvedba dodatnih zdravstvenih storitev)
-
-(1) Ne glede na prvi odstavek 65. člena ZZVZZ in peti odstavek 44.f člena ZZDej Zavod izvajalcem zdravstvene dejavnosti v javni zdravstveni mreži, ki v skladu z dogovorom iz 63. člena ZZVZZ in v okviru zmogljivosti (kader, oprema, prostor) izvajajo zdravstvene storitve nad obsegom programa, dogovorjenega z Zavodom, oziroma zdravstvenih storitev, določenih s pogodbo z Zavodom iz prvega odstavka 65. člena ZZVZZ, zagotovi plačilo opravljenih zdravstvenih storitev v skladu z dogovorom iz 63. člena ZZVZZ. Obseg zdravstvenih storitev iz prejšnjega stavka se z izvajalcem dogovori z dodatkom k pogodbi, če so za to zagotovljena sredstva.
-
-(2) Ukrep iz tega člena velja do 31. decembra 2026.
+#### 32. člen (črtan)
 
 #### 33. člen (podelitev javnega pooblastila združenju zdravstvenih zavodov)
 

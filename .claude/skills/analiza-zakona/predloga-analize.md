@@ -12,11 +12,11 @@ Analiza je sestavljena iz dveh delov na Pull Requestu:
 # AI analiza: <KRATICA / Oznaka novele> — <Polno ime zakona>
 
 - **Datum analize:** YYYY-MM-DD
-- **Status predloga / zakona:** (veljavni zakon – prvi pregled / v javni obravnavi / v proceduri DZ / sprejet)
+- **Status predloga / zakona:** (veljavni zakon – prvi pregled / v javni obravnavi / v proceduri DZ / sprejet / referendum)
 - **Oznaka / EPA / PISRS:** <povezava do uradnega besedila>
 - **Predlagatelj:** <ministrstvo / skupina poslancev / ...>
 
-> **Opomba o AI in metodologiji:** Ta pregled je pripravila umetna inteligenca na podlagi javne metodologije ([`SKILL.md`](https://github.com/janezZakon/zakonodaja/blob/main/.claude/skills/analiza-zakona/SKILL.md)) in spodaj navedenih virov. Poglavja 1–5 so strogo dejstvena; šele 6. poglavje vsebuje normativno oceno skozi [`KOMPAS.md`](https://github.com/janezZakon/zakonodaja/blob/main/KOMPAS.md). Podrobna kritika posameznih členov je dodana kot **vrstični komentarji neposredno na diffu** (zavihek *Files changed*). Če opazite napako ali manjkajoč vir, prosimo za popravek v komentarjih.
+> **Opomba o AI in metodologiji:** Ta pregled je pripravila umetna inteligenca na podlagi javne metodologije analize, objavljene v tem repozitoriju (povezava do metodologije je v [`README.md`](https://github.com/janezZakon/zakonodaja)), in spodaj navedenih virov. Poglavja 1–5 so strogo dejstvena; šele 6. poglavje vsebuje normativno oceno skozi [`KOMPAS.md`](https://github.com/janezZakon/zakonodaja/blob/main/KOMPAS.md). Podrobna kritika posameznih členov je dodana kot **vrstični komentarji neposredno na diffu** spremenjenih matičnih zakonov (zavihek *Files changed*). Če opazite napako ali manjkajoč vir, prosimo za popravek v komentarjih.
 
 ---
 
@@ -29,11 +29,11 @@ Analiza je sestavljena iz dveh delov na Pull Requestu:
 
 ## 2. Pregled ključnih sprememb po členih
 
-| Člen | Prej | Predlog / Zdaj | Praktični pomen |
-|---|---|---|---|
-| X. člen | ... | ... | ... |
+| Člen | Matični zakon | Prej | Predlog / Zdaj | Praktični pomen |
+|---|---|---|---|---|
+| X. člen | `KRATICA` | ... | ... | ... |
 
-*(Podrobna kritika teh členov je pripeta kot vrstični komentarji neposredno na `besedilo.md`.)*
+*(Podrobna kritika teh členov je pripeta kot vrstični komentarji neposredno na spremenjene datoteke v `zakoni/`.)*
 
 ---
 
@@ -100,13 +100,13 @@ Analiza je sestavljena iz dveh delov na Pull Requestu:
 
 ## DEL B: Oblika vrstičnega komentarja na diffu (Inline PR Comment)
 
-Vsak vrstični komentar se pripne neposredno na vrstico konkretnega člena/odstavka v `zakoni/<KRATICA>/besedilo.md`:
+Vsak vrstični komentar se pripne neposredno na spremenjeno vrstico konkretnega člena/odstavka v `zakoni/<polno-ime>-<KRATICA>.md` (za samostojne, začasne ali prehodne določbe pa na datoteko samega interventnega zakona):
 
 ```markdown
-**[<X>. člen — <kratek naslov teme>]**
+**[<X>. člen <KRATICA> (ZIURS <Y>. člen) — <kratek naslov teme>]**
 
 - **Kaj dejansko naredi:** (1–2 stavka v preprosti slovenščini)
 - **Kaj je dobro:** (realna prednost tega člena)
-- **Kritika in tveganja:** (pravne luknje, možnosti izigravanja, skriti stroški, administrativno breme, učinki drugega reda)
+- **Kritika in tveganja:** (pravne luknje, pokvarjeni sklici, možnosti izigravanja, skriti stroški, administrativno breme, učinki drugega reda)
 - **Predlog izboljšave:** (konkretna sprememba besedila ali pogoja)
 ```

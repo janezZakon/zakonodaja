@@ -6,6 +6,13 @@ pisrs_id: ZAKO984
 npb: 14
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 14. člen
 ---
 
 # Zakon o prispevkih za socialno varnost (ZPSV)
@@ -28,6 +35,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Zakon o spremembah in dopolnitvah Zakona o zdravstvenem varstvu in zdravstvenem zavarovanju – ZZVZZ-M (Uradni list RS, št. 91/13 z dne 5. 11. 2013),
 > - Zakon o spremembah in dopolnitvah Zakona o socialno varstvenih prejemkih – ZSVarPre-C (Uradni list RS, št. 99/13 z dne 3. 12. 2013),
 > - Zakon o starševskem varstvu in družinskih prejemkih – ZSDP-1 (Uradni list RS, št. 26/14 z dne 14. 4. 2014).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 14. člen.
 
 ---
 
@@ -98,6 +107,12 @@ Zavezanci za prispevke delodajalcev iz prvega odstavka tega člena so tudi zavez
 Prispevke za socialno varnost iz tretjega odstavka tega člena plačujejo zavezanci do 15. dne v mesecu za pretekli mesec. **([delno prenehal veljati](http://www.uradni-list.si/1/objava.jsp?urlurid=20141068#119.%20člen))**
 
 Ne glede na to, če je z zakoni drugače določeno, se za delodajalca po tem zakonu šteje tudi pravna oseba, katero bremenijo nadomestila plač iz prvega odstavka tega člena (Republika Slovenija, Zavod za pokojninsko in invalidsko zavarovanje Slovenije, Zavod za zdravstveno zavarovanje Slovenije, Zavod Republike Slovenije za zaposlovanje in Jamstveni in preživninski sklad Republike Slovenije). **([delno prenehal veljati](http://www.uradni-list.si/1/objava.jsp?urlurid=20141068#119.%20člen))**
+
+#### 6.a člen
+
+Najvišja osnova za obračunavanje in plačevanje prispevkov za socialno varnost za vse zavezance in za vse prispevke po tem zakonu mesečno znaša 7.500 eurov.
+
+Če osnova za obračunavanje in plačevanje prispevkov presega znesek iz prejšnjega odstavka, se prispevki obračunajo in plačajo od zneska 7.500 eurov.
 
 #### 7. člen
 

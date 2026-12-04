@@ -6,6 +6,13 @@ pisrs_id: ZAKO6280
 npb: 27
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 15.–21. člen
 ---
 
 # Zakon o pokojninskem in invalidskem zavarovanju (ZPIZ-2)
@@ -41,6 +48,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Odločbo o ugotovitvi, da je 396. člen Zakona o pokojninskem in invalidskem zavarovanju v neskladju z Ustavo (Uradni list RS, št. 125/23 z dne 13. 12. 2023),
 > - Zakon o spremembah in dopolnitvah Zakona o pokojninskem in invalidskem zavarovanju – ZPIZ-2N (Uradni list RS, št. 133/23 z dne 27. 12. 2023),
 > - Zakon o spremembah in dopolnitvah Zakona o pokojninskem in invalidskem zavarovanju – ZPIZ-2O (Uradni list RS, št. 90/25 z dne 18. 11. 2025).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 15.–21. člen.
 
 ---
 
@@ -1042,29 +1051,17 @@ Predčasna pokojnina se v obdobju od 1. januarja 2026 do 31. decembra 2034 odmer
 
 (10) Znesek pokojnine iz tretjega do petega odstavka tega člena se ne zagotavlja zavarovancem iz prvega odstavka 401. člena tega zakona, zagotovljena vdovska pokojnina pa se ne zagotavlja, če je vdovi ali vdovcu ali umrlemu zavarovancu ali uživalcu pravic odmerjena pokojnina z upoštevanjem 401. člena tega zakona ali 122. člena Zakona o spremembah in dopolnitvah Zakona o pokojninskem in invalidskem zavarovanju (Uradni list RS, št. 75/19).
 
-(11) Znesek pokojnine iz tretjega in petega odstavka tega člena se ne zagotavlja zavarovancu, ki uveljavi pravico do delne pokojnine, zavarovancu, ki uveljavlja izplačilo dela pokojnine ali izplačilo sorazmernega dela pokojnine po 116. členu tega zakona in zavarovancu, ki po uživanju poklicne pokojnine ne izpolnjuje pogojev za priznanje starostne pokojnine iz 27. člena tega zakona ter pridobi pravico do pokojnine v skladu s tretjim stavkom drugega odstavka 204. člena tega zakona.
+(11) Znesek pokojnine iz tretjega in petega odstavka tega člena se ne zagotavlja zavarovancu, ki uveljavi izplačilo sorazmernega dela pokojnine po 116. členu tega zakona in zavarovancu, ki po uživanju poklicne pokojnine ne izpolnjuje pogojev za priznanje starostne pokojnine iz 27. člena tega zakona ter pridobi pravico do pokojnine v skladu s tretjim stavkom drugega odstavka 204. člena tega zakona.
 
-###### 39.a člen (izplačilo dela pokojnine)
-
-(1) Zavarovancu, ki je obvezno vključen v obvezno zavarovanje s polnim delovnim oziroma zavarovalnim časom in izpolnjuje pogoje za pridobitev pravice do starostne pokojnine po tem zakonu ali je izpolnil pogoje za pridobitev pravice do starostne pokojnine po predpisih, veljavnih do 31. decembra 2012, in sicer v skladu s prvim odstavkom 391. člena ali 394. členom tega zakona, se od prvega naslednjega dne po vložitvi zahteve mesečno izplačuje 40 % starostne pokojnine, do katere bi bil upravičen na dan njene uveljavitve. Zavarovancu se del pokojnine iz prejšnjega stavka lahko izplačuje največ tri leta nadaljnje vključenosti v obvezno zavarovanje za polni delovni oziroma zavarovalni čas.
-
-(2) Izplačilo dela pokojnine lahko uveljavi tudi uživalec starostne pokojnine, uveljavljene po splošnih predpisih, ki se je oziroma se bo obvezno vključil v obvezno zavarovanje za polni delovni oziroma zavarovalni čas. Del pokojnine se izplačuje v višini 40 % že uveljavljene pokojnine od prvega naslednjega dne po vložitvi zahteve, vendar največ od vključitve v obvezno zavarovanje s polnim delovnim oziroma zavarovalnim časom. Del pokojnine se izplačuje do prenehanja zavarovanja s polnim delovnim oziroma zavarovalnim časom oziroma največ tri leta nadaljnje vključenosti v obvezno zavarovanje za polni delovni oziroma zavarovalni čas.
-
-(3) Če je posameznik uveljavil izplačilo po prvem in drugem odstavku tega člena, se 40 % pokojnine lahko skupno izplačuje največ za tri leta nadaljnje vključenosti v obvezno pokojninsko in invalidsko zavarovanje.
-
-(4) Zavarovancu, ki je uveljavil izplačilo dela pokojnine, se po poteku obdobja iz prvega, drugega ali tretjega odstavka tega člena izplačuje 20 % starostne pokojnine, ki je bila osnova za odmero 40 % starostne pokojnine z uskladitvami, če je obvezno vključen v obvezno zavarovanje za polni delovni oziroma zavarovalni čas. Zavod po uradni dolžnosti začne izplačevati spremenjeno višino izplačila dela pokojnine.
-
-(5) Med uživanjem dela pokojnine iz prvega, drugega oziroma četrtega odstavka tega člena ni mogoče zahtevati spremembe odmere dela pokojnine, razen v primeru uveljavitve pravice do pokojnine in ponovnega vstopa v zavarovanje za polni delovni oziroma zavarovalni čas.
-
-(6) Zavod v informaciji, ki jo pošlje zavarovancu po uradni dolžnosti na podlagi šestega odstavka 140. člena tega zakona, opozori na možnost uveljavitve izplačevanja 40 % starostne pokojnine na podlagi prvega in drugega odstavka tega člena in poda pojasnilo o izplačevanju 20 % starostne pokojnine po uradni dolžnosti na podlagi četrtega odstavka tega člena.
+###### 39.a člen (črtan)
 
 ### IV. poglavje: DELNA POKOJNINA
 
 ###### 40. člen (delna pokojnina)
 
-(1) Zavarovanec iz 14., 15., 16., 17. in četrtega odstavka 19. člena tega zakona, ki je izpolnil pogoje za pridobitev pravice do predčasne ali starostne pokojnine, lahko pridobi pravico do delne pokojnine, če ostane v obveznem zavarovanju v obsegu, ki ustreza sorazmernemu delu polnega delovnega oziroma zavarovalnega časa, vendar najmanj dve uri dnevno ali 10 ur tedensko.
+(1) Zavarovanec iz 14., 15., 16., 17. in četrtega odstavka 19. člena tega zakona, ki je izpolnil pogoje za pridobitev pravice do predčasne pokojnine, lahko pridobi pravico do delne pokojnine, če ostane v obveznem zavarovanju v obsegu, ki ustreza sorazmernemu delu polnega delovnega oziroma zavarovalnega časa, vendar najmanj dve uri dnevno ali 10 ur tedensko.
 
-(2) Delna pokojnina se odmeri od predčasne ali starostne pokojnine, odmerjene na dan njene uveljavitve, v odstotku, ustreznem skrajšanju polnega delovnega časa, in sicer v višini:
+(2) Delna pokojnina se odmeri od predčasne pokojnine, odmerjene na dan njene uveljavitve, v odstotku, ustreznem skrajšanju polnega delovnega časa, in sicer v višini:
 
 - 75 %, ko zavarovanec dela dve uri dnevno ali znaša zavarovalni čas od 10 do 14 ur tedensko;
 
@@ -1078,55 +1075,17 @@ Predčasna pokojnina se v obdobju od 1. januarja 2026 do 31. decembra 2034 odmer
 
 - 12,5 %, ko zavarovanec dela sedem ur dnevno ali znaša zavarovalni čas od 35 do 39 ur tedensko.
 
-(3) Zavarovancu, ki je izpolnil pogoje za pridobitev pravice do starostne pokojnine, se delna pokojnina poveča za sorazmerni del zneska, ki bi se mu izplačeval na podlagi 39.a člena tega zakona, če je obvezno vključen v obvezno zavarovanje za vsaj štiri ure dnevno oziroma 20 ur tedensko.
+(3) Zavarovancu se v času prejemanja delne pokojnine zaradi spremembe obsega zavarovanja iz prvega odstavka tega člena spremeni višina delne pokojnine. Novi znesek delne pokojnine se izplačuje od spremembe obsega zavarovanja.
 
-(4) Sorazmerni del zneska iz prejšnjega odstavka, ki se izplačuje največ tri leta, znaša:
+(4) Po prenehanju uživanja delne pokojnine lahko zavarovanec zahteva:
 
-- 20 %, kadar zavarovanec dela štiri ure dnevno ali znaša zavarovalni čas od 20 do 24 ur tedensko;
+- izplačilo usklajenega zneska predčasne pokojnine, ugotovljene ob odmeri delne pokojnine ali
 
-- 25 %, kadar zavarovanec dela pet ur dnevno ali znaša zavarovalni čas od 25 do 29 ur tedensko;
+- odstotno povečanje predčasne pokojnine, ugotovljene ob odmeri delne pokojnine, glede na dejansko dopolnjeno pokojninsko dobo v času prejemanja delne pokojnine in starost na dan uveljavitve odstotnega povečanja ali
 
-- 30 %, kadar zavarovanec dela šest ur dnevno ali znaša zavarovalni čas od 30 do 34 ur tedensko;
+- ponovno odmero predčasne pokojnine ali odmero starostne pokojnine, ob upoštevanju osnov, od katerih so plačani prispevki, glede na dopolnjeno pokojninsko dobo in starost ob prenehanju uživanja delne pokojnine.
 
-- 35 %, kadar zavarovanec dela sedem ur dnevno ali znaša zavarovalni čas od 35 do 39 ur tedensko.
-
-(5) Sorazmerni del zneska iz tretjega odstavka po preteku obdobja treh let znaša:
-
-- 10 %, kadar zavarovanec dela štiri ure dnevno ali znaša zavarovalni čas od 20 do 24 ur tedensko;
-
-- 12,5 %, kadar zavarovanec dela pet ur dnevno ali znaša zavarovalni čas od 25 do 29 ur tedensko;
-
-- 15 %, kadar zavarovanec dela šest ur dnevno ali znaša zavarovalni čas od 30 do 34 ur tedensko;
-
-- 17,5 %, kadar zavarovanec dela sedem ur dnevno ali znaša zavarovalni čas od 35 do 39 ur tedensko.
-
-(6) Zavarovancu se v času prejemanja delne pokojnine zaradi spremembe obsega zavarovanja iz prvega odstavka tega člena spremeni višina delne pokojnine. Novi znesek delne pokojnine se izplačuje od spremembe obsega zavarovanja.
-
-(7) Po prenehanju uživanja delne pokojnine lahko zavarovanec zahteva:
-
-- izplačilo usklajenega zneska predčasne ali starostne pokojnine, ugotovljene ob odmeri delne pokojnine ali
-
-- odstotno povečanje predčasne ali starostne pokojnine, ugotovljene ob odmeri delne pokojnine, glede na dejansko dopolnjeno pokojninsko dobo v času prejemanja delne pokojnine in starost na dan uveljavitve odstotnega povečanja ali
-
-- ponovno odmero predčasne ali starostne pokojnine ali odmero starostne pokojnine, ob upoštevanju osnov, od katerih so plačani prispevki, glede na dopolnjeno pokojninsko dobo in starost ob prenehanju uživanja delne pokojnine.
-
-###### 40.a člen (omejitev izplačevanja dela pokojnine, višje delne pokojnine in višjega sorazmernega dela pokojnine)
-
-(1) Če je zavarovanec v različnih časovnih obdobjih uveljavil izplačilo dela pokojnine na podlagi prvega ali drugega odstavka 39.a člena tega zakona, delno pokojnino na podlagi tretjega odstavka 40. člena tega zakona, ki je povišana za sorazmerni del izplačila 40 % starostne pokojnine oziroma sorazmerni del pokojnine na podlagi četrtega odstavka 116. člena tega zakona, ki je povišan za sorazmerni del izplačila 40 % starostne pokojnine, znaša skupno obdobje prejemanja dela pokojnine, višje delne pokojnine oziroma višjega sorazmernega dela pokojnine največ tri leta vključitve v obvezno zavarovanje.
-
-(2) Po poteku obdobja iz prejšnjega odstavka se zavarovancu izplačuje 20 % starostne pokojnine, oziroma delna pokojnina, povišana za sorazmerni del izplačila 20 % starostne pokojnine oziroma sorazmerni del starostne pokojnine, povišan za sorazmerni del izplačila 20 % starostne pokojnine, če izpolnjuje pogoje iz četrtega odstavka 39.a člena tega zakona, tretjega odstavka 40. člena tega zakona ali četrtega odstavka 116. člena tega zakona.
-
-(3) Izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena tega zakona in sorazmerni del zneska po četrtem odstavku 116. člena tega zakona se ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela po predpisih o zdravstvenem varstvu in zdravstvenem zavarovanju, daljše od 30 delovnih dni oziroma če je na dan vložitve zahteve že odsoten z dela zaradi začasne zadržanosti z dela po predpisih o zdravstvenem varstvu in zdravstvenem zavarovanju več kot 30 delovnih dni, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka.
-
-(4) Zavarovancu iz prejšnjega odstavka se po uradni dolžnosti prejemek začne znova izplačevati, ko začne opravljati delo.
-
-(5) Zavod pridobi podatke o začasni zadržanosti z dela iz tretjega odstavka tega člena od Zavoda za zdravstveno zavarovanje Slovenije in po uradni dolžnosti preneha izplačevati prejemke iz tretjega odstavka tega člena.
-
-(6) Izplačilo dela pokojnine iz 39.a člena tega zakona ne pripada zavarovancem, ki so v zavarovanje vključeni na podlagi prvega odstavka 19. člena tega zakona.
-
-(7) Izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku prejšnjega člena in sorazmerni del zneska po četrtem odstavku 116. člena tega zakona se ne prizna, če zavarovanec iz šestega odstavka 14. člena ter iz 15., 16. in 17. člena tega zakona na dan uveljavitve izplačila nima v celoti poravnanih prispevkov za socialno varnost.
-
-(8) Zavod pridobi podatke iz prejšnjega odstavka od finančne uprave.
+###### 40.a člen (črtan)
 
 ### V. poglavje: INVALIDSKA POKOJNINA
 
@@ -2164,11 +2123,33 @@ Vdovi ali vdovcu, ki je v skladu s prejšnjim členom izgubil pravico do vdovske
 
 Družinski član ne more pridobiti pravice do vdovske ali družinske pokojnine ali jo izgubi, če je s pravnomočno sodno odločbo obsojen za naklepno kaznivo dejanje uboja zavarovanca.
 
+###### 115.a člen (dvojni status in izplačilo 100 % pokojnine)
+
+(1) Zavarovanec, ki izpolnjuje pogoje za pridobitev pravice do starostne pokojnine na podlagi tretjega ali četrtega odstavka 27. člena tega zakona, ali uživalec starostne pokojnine, uveljavljene po splošnih predpisih, ki izpolnjuje pogoje za pridobitev pravice do starostne pokojnine na podlagi tretjega ali četrtega odstavka 27. člena tega zakona in na območju Republike Slovenije nadaljuje z delom na podlagi pogodbe o zaposlitvi oziroma z opravljanjem dejavnosti ali začne ponovno delati na podlagi pogodbe o zaposlitvi oziroma opravljati dejavnost, pridobi lastnost zavarovanca iz 14., 15., 16., 17. in četrtega odstavka 19. člena tega zakona.
+
+(2) Oseba iz prejšnjega odstavka ima hkrati status zavarovanca in status uživalca ter se ji zagotavlja 100 % izplačilo pokojnine.
+
+(3) Oseba, ki skupaj z dodano dobo izpolnjuje pogoj dopolnjene pokojninske dobe za pridobitev pravice do starostne pokojnine, ni upravičena do 100 % izplačila pokojnine po tem členu, dokler ne izpolni zahtevanega pogoja pokojninske dobe brez dodane dobe.
+
+(4) Med uživanjem izplačila 100 % pokojnine ni mogoče zahtevati spremembe odmere izplačila pokojnine, razen v primeru uveljavitve pravice do pokojnine in ponovnega vstopa v zavarovanje.
+
+(5) Osebi se izplačuje 100 % pokojnina od prvega naslednjega dne po vložitvi zahteve v višini 100 % uveljavljene starostne pokojnine oziroma 100 % starostne pokojnine, do katere bi bila upravičena na dan njene uveljavitve, vendar največ od izpolnitve pogojev za priznanje pravice do starostne pokojnine. Pri tem oseba ni upravičena do izplačila 100 % pokojnine, odmerjene od najnižje pokojninske osnove v skladu s tretjim odstavkom 36. člena tega zakona, ter prav tako ne do izplačila pokojnine v višini zagotovljene pokojnine v skladu s tretjim in petim odstavkom 39. člena tega zakona.
+
+(6) Izplačilo 100 % pokojnine se ne izplačuje, če oseba ne dela zaradi začasne zadržanosti z dela po predpisih o zdravstvenem varstvu in zdravstvenem zavarovanju, daljše od 30 koledarskih dni oziroma če je na dan vložitve zahteve že odsotna z dela zaradi začasne zadržanosti z dela po predpisih o zdravstvenem varstvu in zdravstvenem zavarovanju več kot 30 koledarskih dni.
+
+(7) Zavarovancu iz prejšnjega odstavka začne zavod po uradni dolžnosti prejemek znova izplačevati, ko začne opravljati delo.
+
+(8) Zavod pridobi podatke o začasni zadržanosti z dela iz šestega odstavka tega člena od Zavoda za zdravstveno zavarovanje Slovenije in po uradni dolžnosti preneha in znova začne izplačevati prejemke iz drugega odstavka tega člena.
+
+(9) Osebi, ki se ji izplačuje pokojnina po tem členu, se pri priznanju pravice do starostne pokojnine čas vključitve v obvezno zavarovanje po uveljavitvi pravice do izplačila 100 % pokojnine ne upošteva za ugodnejše vrednotenje pokojninske dobe po drugem in dvanajstem odstavku 37. člena tega zakona, 125. členu Zakona o spremembah in dopolnitvah Zakona o pokojninskem in invalidskem zavarovanju (Uradni list RS, št. 75/19) in 161. členu Zakona o spremembah in dopolnitvah Zakona o pokojninskem in invalidskem zavarovanju (Uradni list RS, št. 90/25).
+
+(10) Izplačilo 100 % pokojnine se ne prizna, če zavarovanec iz šestega odstavka 14. člena ter iz 15., 16. in 17. člena tega zakona na dan uveljavitve izplačila nima v celoti poravnanih prispevkov za socialno varnost.
+
 ###### 116. člen (ponovni vstop v zavarovanje)
 
-(1) Uživalec starostne, predčasne, vdovske ali družinske pokojnine, ki na območju Republike Slovenije začne ponovno delati oziroma opravljati dejavnost, znova pridobi lastnost zavarovanca iz 14., 15., 16., 17. in četrtega odstavka 19. člena tega zakona, pokojnina pa se mu v tem času ne izplačuje. Pokojnina se ne izplačuje tudi uživalcu pokojnine iz tega odstavka, ki pridobi lastnost zavarovanca po prvem odstavku 25. člena tega zakona. Pokojnina se preneha izplačevati z dnem ponovne pridobitve lastnosti zavarovanca.
+(1) Uživalec predčasne, vdovske ali družinske pokojnine, ki na območju Republike Slovenije začne ponovno delati oziroma opravljati dejavnost, znova pridobi lastnost zavarovanca iz 14., 15., 16., 17. in četrtega odstavka 19. člena tega zakona, pokojnina pa se mu v tem času ne izplačuje. Pokojnina se preneha izplačevati z dnem ponovne pridobitve lastnosti zavarovanca.
 
-(2) Uživalcu starostne, predčasne in vdovske pokojnine, ki na območju Republike Slovenije začne ponovno delati oziroma opravljati dejavnost v obsegu, ki ustreza sorazmernemu delu polnega delovnega oziroma zavarovalnega časa, vendar zavarovanci iz 14. člena tega zakona najmanj dve uri dnevno ali 10 ur tedensko in zavarovanci iz 15., 16. in 17. člena tega zakona najmanj s četrtino polnega zavarovalnega časa, se izplačuje sorazmerni del pokojnine, in sicer v višini:
+(2) Uživalcu predčasne in vdovske pokojnine, ki na območju Republike Slovenije začne ponovno delati oziroma opravljati dejavnost v obsegu, ki ustreza sorazmernemu delu polnega delovnega oziroma zavarovalnega časa, vendar zavarovanci iz 14. člena tega zakona najmanj dve uri dnevno ali 10 ur tedensko in zavarovanci iz 15., 16. in 17. člena tega zakona najmanj s četrtino polnega zavarovalnega časa, se izplačuje sorazmerni del pokojnine, in sicer v višini:
 
 - 75 %, ko zavarovanec dela dve uri dnevno ali znaša zavarovalni čas od 10 do 14 ur tedensko;
 
@@ -2184,43 +2165,21 @@ Družinski član ne more pridobiti pravice do vdovske ali družinske pokojnine a
 
 Sorazmerni del pokojnine se začne izplačevati z dnem ponovne pridobitve lastnosti zavarovanca.
 
-(3) Uživalcu starostne, predčasne ali vdovske pokojnine, ki na območju Republike Slovenije začne ponovno opravljati naloge oskrbovalca družinskega člana za zavarovanca, ki ima dva oskrbovalca družinskega člana, ter pridobi lastnost zavarovanca iz četrtega odstavka 19. člena tega zakona za 20 ur tedensko, se izplačuje sorazmerni del pokojnine, in sicer v višini 50 odstotkov.
+(3) Uživalcu predčasne ali vdovske pokojnine, ki na območju Republike Slovenije začne ponovno opravljati naloge oskrbovalca družinskega člana za zavarovanca, ki ima dva oskrbovalca družinskega člana, ter pridobi lastnost zavarovanca iz četrtega odstavka 19. člena tega zakona za 20 ur tedensko, se izplačuje sorazmerni del pokojnine, in sicer v višini 50 odstotkov.
 
-(4) Zavarovancu iz drugega in tretjega odstavka tega člena, ki je prejemal starostno pokojnino, se sorazmerni del starostne pokojnine poveča za sorazmerni del zneska, ki bi se mu izplačeval na podlagi 39.a člena tega zakona, če je obvezno vključen v obvezno zavarovanje za vsaj štiri ure dnevno oziroma 20 ur tedensko.
+(4) Zavarovanec iz drugega odstavka tega člena lahko v času izplačevanja sorazmernega dela pokojnine zahteva spremembo izplačila sorazmernega dela pokojnine zaradi spremembe števila ur dela oziroma opravljanja dejavnosti. Novi sorazmerni del pokojnine, ki se določi na novo, se izplačuje od spremembe obsega dela oziroma opravljanja dejavnosti.
 
-(5) Sorazmerni del zneska iz prejšnjega odstavka, ki se izplačuje največ tri leta, znaša:
+(5) Če začne uživalec invalidske pokojnine na območju Republike Slovenije ponovno delati ali opravljati dejavnost v obsegu, ki ima za posledico ponovno pridobitev lastnosti zavarovanca iz 14., 15., 16., 17. člena in četrtega odstavka 19. člena tega zakona, izgubi pravico do pokojnine z dnem vzpostavitve obveznosti zavarovanja.
 
-- 20 %, kadar zavarovanec dela štiri ure dnevno ali znaša zavarovalni čas od 20 do 24 ur tedensko;
+(6) Ne glede na določbo prejšnjega odstavka ne izgubi pravice do pokojnine uživalec invalidske pokojnine iz tega zakona, ki je kategoriziran vrhunski športnik in se zaposli v državni upravi kot športnik. Pravica do invalidske pokojnine mu miruje od dne vzpostavitve obveznosti zavarovanja do dne prenehanja delovnega razmerja iz naslova zaposlovanja vrhunskih športnikov. Po prenehanju obveznega zavarovanja na tej podlagi se upravičencu ponovno začne izplačevati znesek že priznane in odmerjene pokojnine.
 
-- 25 %, kadar zavarovanec dela pet ur dnevno ali znaša zavarovalni čas od 25 do 29 ur tedensko;
+(7) Uživalcu pokojnine iz prvega odstavka tega člena, ki v tujini začne ponovno delati oziroma opravljati dejavnost in je na tej podlagi v tujini vključen v obvezno pokojninsko zavarovanje, se pokojnina preneha izplačevati z dnem začetka opravljanja dela oziroma dejavnosti.
 
-- 30 %, kadar zavarovanec dela šest ur dnevno ali znaša zavarovalni čas od 30 do 34 ur tedensko;
+(8) Če začne uživalec invalidske pokojnine v tujini ponovno delati ali opravljati dejavnost in je na tej podlagi v tujini vključen v obvezno pokojninsko in invalidsko zavarovanje, izgubi pravico do pokojnine z dnem vključitve v zavarovanje.
 
-- 35 %, kadar zavarovanec dela sedem ur dnevno ali znaša zavarovalni čas od 35 do 39 ur tedensko.
+(9) Uživalcu predčasne, vdovske ali družinske pokojnine, ki se zaposli v mednarodni organizaciji s sedežem v državi, za katero veljajo predpisi EU o koordinaciji sistemov socialne varnosti, v institucijah EU ali je poslanec v Evropskem parlamentu, se za čas opravljanja zaposlitve ali opravljanja mandata pokojnina ne izplačuje. Uživalec invalidske pokojnine z zaposlitvijo po tem odstavku z dnem vključitve v obvezno pokojninsko in invalidsko zavarovanje izgubi pravico do pokojnine.
 
-(6) Sorazmerni del zneska iz četrtega odstavka tega člena po preteku obdobja treh let znaša:
-
-- 10 %, kadar zavarovanec dela štiri ure dnevno ali znaša zavarovalni čas od 20 do 24 ur tedensko;
-
-- 12,5 %, kadar zavarovanec dela pet ur dnevno ali znaša zavarovalni čas od 25 do 29 ur tedensko;
-
-- 15 %, kadar zavarovanec dela šest ur dnevno ali znaša zavarovalni čas od 30 do 34 ur tedensko;
-
-- 17,5 %, kadar zavarovanec dela sedem ur dnevno ali znaša zavarovalni čas od 35 do 39 ur tedensko.
-
-(7) Zavarovanec iz drugega in četrtega odstavka tega člena lahko v času izplačevanja sorazmernega dela pokojnine zahteva spremembo izplačila sorazmernega dela pokojnine zaradi spremembe števila ur dela oziroma opravljanja dejavnosti. Novi sorazmerni del pokojnine, ki se določi na novo, se izplačuje od spremembe obsega dela oziroma opravljanja dejavnosti.
-
-(8) Če začne uživalec invalidske pokojnine na območju Republike Slovenije ponovno delati ali opravljati dejavnost v obsegu, ki ima za posledico ponovno pridobitev lastnosti zavarovanca iz 14., 15., 16., 17. člena in četrtega odstavka 19. člena tega zakona, izgubi pravico do pokojnine z dnem vzpostavitve obveznosti zavarovanja.
-
-(9) Ne glede na določbo prejšnjega odstavka ne izgubi pravice do pokojnine uživalec invalidske pokojnine iz tega zakona, ki je kategoriziran vrhunski športnik in se zaposli v državni upravi kot športnik. Pravica do invalidske pokojnine mu miruje od dne vzpostavitve obveznosti zavarovanja do dne prenehanja delovnega razmerja iz naslova zaposlovanja vrhunskih športnikov. Po prenehanju obveznega zavarovanja na tej podlagi se upravičencu ponovno začne izplačevati znesek že priznane in odmerjene pokojnine.
-
-(10) Uživalcu pokojnine iz prvega odstavka tega člena, ki v tujini začne ponovno delati oziroma opravljati dejavnost in je na tej podlagi v tujini vključen v obvezno pokojninsko zavarovanje, se pokojnina preneha izplačevati z dnem začetka opravljanja dela oziroma dejavnosti.
-
-(11) Če začne uživalec invalidske pokojnine v tujini ponovno delati ali opravljati dejavnost in je na tej podlagi v tujini vključen v obvezno pokojninsko in invalidsko zavarovanje, izgubi pravico do pokojnine z dnem vključitve v zavarovanje.
-
-(12) Uživalcu starostne, predčasne, vdovske ali družinske pokojnine, ki se zaposli v mednarodni organizaciji s sedežem v državi, za katero veljajo predpisi EU o koordinaciji sistemov socialne varnosti, v institucijah EU ali je poslanec v Evropskem parlamentu, se za čas opravljanja zaposlitve ali opravljanja mandata pokojnina ne izplačuje. Uživalec invalidske pokojnine z zaposlitvijo po tem odstavku z dnem vključitve v obvezno pokojninsko in invalidsko zavarovanje izgubi pravico do pokojnine.
-
-(13) Če za uživalca pokojnine iz drugega odstavka 204. člena tega zakona nastopi obveznost zavarovanja na podlagi 14., 15., 16., 17. in 19. člena tega zakona, se za čas obveznega zavarovanja pokojnina ne izplačuje.
+(10) Če za uživalca pokojnine iz drugega odstavka 204. člena tega zakona nastopi obveznost zavarovanja na podlagi 14., 15., 16., 17. in 19. člena tega zakona, se za čas obveznega zavarovanja pokojnina ne izplačuje.
 
 ###### 117. člen (ponovna odmera pokojnine)
 
@@ -2668,6 +2627,16 @@ Zavod v skladu s finančnim načrtom in splošnimi akti, na podlagi javnega razp
 (15) Prispevke iz prejšnjega odstavka zavodu pokriva Republika Slovenija iz proračuna v skladu s 161. členom tega zakona.
 
 (16) Ne glede na drugi, tretji in četrti odstavek tega člena se zavarovanec lahko zavaruje tudi od zavarovalne osnove, ki presega znesek zavarovalne osnove, v katero je uvrščen v skladu s prvim odstavkom tega člena, vendar največ od zneska iz petega odstavka tega člena.
+
+###### 145.a člen (najnižja osnova za samozaposlene in kmete)
+
+(1) Ne glede na četrti odstavek prejšnjega člena se zavarovalna osnova za zavarovanca iz 15. in 17. člena tega zakona, pri katerem letni prihodek ne preseže letne minimalne plače v Republiki Sloveniji, določi največ v višini 45 % minimalne letne plače.
+
+(2) Če zavarovanec iz prejšnjega odstavka oceni, da zavarovalna osnova ne ustreza pričakovanemu dobičku v tekočem letu, lahko za naprej plačuje prispevke od zavarovalne osnove, zmanjšane za največ 20 %, vendar ne manj kot znaša zavarovalna osnova iz prejšnjega odstavka. Če v tem primeru zavarovalna osnova, ugotovljena na podlagi dejanskega dobička za to leto, za več kot 20 % preseže znižano zavarovalno osnovo, od katere so se plačevali prispevki, se v prihodnjem obdobju prispevki plačujejo od zavarovalne osnove, določene na podlagi dejansko ugotovljenega dobička, povečane za 20 %.
+
+(3) Zavarovalna osnova iz prvega odstavka tega člena predstavlja osnovo za plačilo prispevkov za pokojninsko in invalidsko zavarovanje, zdravstveno zavarovanje, zavarovanje za primer brezposelnosti, zavarovanje za dolgotrajno oskrbo, starševsko varstvo ter zavarovanje za primer poškodb pri delu in poklicne bolezni, ki jih zavarovanci iz 15. in 17. člena ZPIZ-2 plačujejo v skladu z zakoni, ki urejajo posamezne vrste prispevkov.
+
+(4) Zavarovanec lahko ukrep iz tega člena koristi samo enkrat za obdobje 24 mesecev.
 
 ###### 146. člen (osnova za prispevke iz drugega pravnega razmerja)
 

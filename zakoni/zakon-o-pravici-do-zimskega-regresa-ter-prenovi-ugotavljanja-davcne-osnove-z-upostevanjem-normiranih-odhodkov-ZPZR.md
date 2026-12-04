@@ -6,6 +6,13 @@ pisrs_id: ZAKO9359
 npb: 1
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 5.–13. člen
 ---
 
 # Zakon o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov (ZPZR)
@@ -15,6 +22,8 @@ besedilo_pridobljeno: 2026-12-03
 > Neuradno prečiščeno besedilo Zakona o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov obsega:
 > - Zakon o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov - ZPZR (Uradni list RS, št. 91/25 z dne 19. 11. 2025),
 > - Zakon o spremembah in dopolnitvah Zakona o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov - ZPZR-A (Uradni list RS, št. 32/26 z dne 6. 3. 2026).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 5.–13. člen.
 
 ---
 
@@ -22,7 +31,7 @@ besedilo_pridobljeno: 2026-12-03
 
 ### 1. člen (vsebina)
 
-(1) Ta zakon določa pravico delavke in delavca (v nadaljnjem besedilu: delavec) do zimskega regresa, njegovo višino, izplačilo in obravnavo glede plačila dohodnine in prispevkov za socialno varnost. S tem zakonom se ureja tudi prenova ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov z odstopom od določb Zakona o dohodnini (Uradni list RS, št. 13/11 – uradno prečiščeno besedilo, 9/12 – odl. US, 24/12, 30/12, 40/12 – ZUJF, 75/12, 94/12, 52/13 – odl. US, 96/13, 29/14 – odl. US, 50/14, 23/15, 55/15, 63/16, 69/17, 21/19, 28/19, 66/19, 39/22, 132/22 – odl. US, 158/22, 131/23 – ZORZFS, 104/24, 22/25 – ZZZRO-1 in 40/25 – ZINR; v nadaljnjem besedilu: ZDoh-2).
+(1) Ta zakon določa pravico delavke in delavca (v nadaljnjem besedilu: delavec) do zimskega regresa, njegovo višino, izplačilo in obravnavo glede plačila dohodnine in prispevkov za socialno varnost.
 
 (2) Za delavca po tem zakonu se šteje oseba iz prvega odstavka 5. člena Zakona o delovnih razmerjih (Uradni list RS, št. 21/13, 78/13 – popr., 47/15 – ZZSDT, 33/16 – PZ-F, 52/16, 15/17 – odl. US, 22/19 – ZPosS, 81/19, 203/20 – ZIUPOPDVE, 119/21 – ZČmIS-A, 202/21 – odl. US, 15/22, 54/22 – ZUPŠ-1, 114/23, 136/23 – ZIUZDS in 70/25 – ZUTD-I; v nadaljnjem besedilu: ZDR-1).
 
@@ -48,7 +57,7 @@ besedilo_pridobljeno: 2026-12-03
 
 ### 4. člen (obdavčitev)
 
-(1) Zimski regres se ne všteva v davčno osnovo za dohodnino od dohodka iz delovnega razmerja do višine, določene z 2. členom tega zakona, vendar skupaj s plačilom za poslovno uspešnost do višine iz 12. točke prvega odstavka 44. člena ZDoh-2. Če zimski regres presega višino, določeno z 2. členom tega zakona, se razlika šteje kot plačilo za poslovno uspešnost v skladu s pogoji in do višine iz 12. točke prvega odstavka 44. člena ZDoh-2.
+(1) Zimski regres se ne všteva v davčno osnovo za dohodnino od dohodka iz delovnega razmerja do višine, določene z 2. členom tega zakona, vendar skupaj s plačilom za poslovno uspešnost do višine iz 12. točke prvega odstavka 44. člena Zakona o dohodnini (Uradni list RS, št. 13/11 – uradno prečiščeno besedilo, 9/12 – odl. US, 24/12, 30/12, 40/12 – ZUJF, 75/12, 94/12, 96/13, 29/14 – odl. US, 50/14, 23/15, 55/15, 63/16, 69/17, 21/19, 28/19, 66/19, 39/22, 132/22 – odl. US, 158/22, 131/23 – ZORZFS, 104/24, 22/25 – ZZZRO-1 in 40/25 – ZINR; v nadaljnjem besedilu: ZDoh-2). Če zimski regres presega višino, določeno z 2. členom tega zakona, se razlika šteje kot plačilo za poslovno uspešnost v skladu s pogoji in do višine iz 12. točke prvega odstavka 44. člena ZDoh-2.
 
 (2) Za zimski regres se uporabljata šesti odstavek 41. člena in trinajsti odstavek 127. člena ZDoh-2.
 
@@ -60,116 +69,17 @@ besedilo_pridobljeno: 2026-12-03
 
 (2) Če znesek zimskega regresa presega višino, ki je za posamezno leto določena v 2. členu tega zakona, se razlika šteje za drug prejemek na podlagi delovnega razmerja v skladu s prvim odstavkom 144. člena ZPIZ-2. Če se zimski regres za posamezno leto izplača v dveh ali več delih, se ob izplačilu naslednjega oziroma zadnjega dela zimskega regresa za to leto ugotovi celotna višina zimskega regresa in izvrši obračun prispevkov za socialno varnost od posameznih delov zimskega regresa.
 
-## III. ODSTOP OD DOLOČB ZDoh-2 GLEDE UGOTAVLJANJA DAVČNE OSNOVE Z UPOŠTEVANJEM NORMIRANIH ODHODKOV
+## (črtan)
 
-### 6. člen (davčna osnova)
+### 6. člen (črtan)
 
-(1) Ne glede 48. člen ZDoh-2 je do ustrezne ureditve v zakonu, ki ureja dohodnino, davčna osnova od dohodka iz dejavnosti dobiček, ki se ugotovi kot razlika med prihodki in odhodki, doseženimi v zvezi z opravljanjem dejavnosti, če ni s tem zakonom drugače določeno.
-
-(2) Za ugotavljanje prihodkov in odhodkov se uporabljajo predpisi o obdavčitvi dohodkov pravnih oseb, če ni s tem členom ali ZDoh-2 drugače določeno.
-
-(3) Zavezanec lahko pri ugotavljanju davčne osnove davčnega leta upošteva normirane odhodke v višini, določeni v 59. členu ZDoh-2, če priglasi ugotavljanje davčne osnove z upoštevanjem dejanskih prihodkov in normiranih odhodkov v skladu z zakonom, ki ureja davčni postopek, če povprečje prihodkov iz dejavnosti, ugotovljenih po pravilih o računovodenju, dveh zaporednih predhodnih davčnih let pred tem davčnim letom ne presega:
-
-- 120.000 eurov in je bil v teh dveh predhodnih davčnih letih v posameznem davčnem letu v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev,
-
-- 50.000 eurov in v teh dveh predhodnih davčnih letih v posameznem davčnem letu v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, ni bil obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev,
-
-- 85.000 eurov in ne izpolnjuje pogojev iz prve in druge alineje tega odstavka,
-
-in ni z drugimi določbami tega člena ali zakonom drugače določeno.
-
-(4) Pri presoji izpolnjevanja pogojev za vstop v sistem ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov iz prejšnjega odstavka se za zavezanca, ki je v kateremkoli od dveh zaporednih predhodnih davčnih letih pred tem davčnim letom opravljal dejavnost le del davčnega leta, povprečje prihodkov dveh zaporednih predhodnih davčnih let pred tem davčnim letom, ugotovljenih po pravilih o računovodenju, iz prejšnjega odstavka prilagodi sorazmerno glede na obdobje opravljanja dejavnosti v teh davčnih letih.
-
-(5) Za posamezno kmetijsko in dopolnilno dejavnost se sme v okviru kmečkega gospodinjstva kot zavezanec priglasiti en sam nosilec dejavnosti.
-
-(6) Ne glede na tretji odstavek tega člena, lahko zavezanec iz drugega odstavka 47. člena ZDoh-2 pri ugotavljanju davčne osnove naslednjega davčnega leta upošteva normirane odhodke v višini, določeni v 59. členu ZDoh-2, če priglasi ugotavljanje davčne osnove z upoštevanjem dejanskih prihodkov in normiranih odhodkov v skladu z zakonom, ki ureja davčni postopek, in povprečje prihodkov iz dejavnosti, ugotovljenih po pravilih o računovodenju, dveh zaporednih predhodnih davčnih let ne presega 120.000 eurov na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodarstva, v skladu z zakonom, ki ureja obvezno pokojninsko in invalidsko zavarovanje.
-
-(7) Pri presoji izpolnjevanja pogojev za vstop v sistem ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov iz prejšnjega odstavka se za zavezanca, ki je na novo priglasil ugotavljanje davčne osnove po drugem odstavku 47. člena ZDoh-2, šteje, da so v dveh zaporednih davčnih letih pred tem davčnim letom prihodki nosilca in drugih članov kmečkega gospodinjstva iz osnovne kmetijske in osnovne gozdarske dejavnosti enaki nič.
-
-(8) Za potrebe določanja višine prihodkov iz tretjega in šestega odstavka tega člena se ne uporabljata četrti in sedmi odstavek tega člena, če je v 18 mesecih pred priglasitvijo ugotavljanja davčne osnove na podlagi dejanskih prihodkov in normiranih odhodkov:
-
-- zavezanec ustanovil družbo, zavod ali primerljivo osebo po tujem pravu,
-
-- prišlo do preoblikovanja zavezanca s prenosom dela podjetja na družbo, s pridobitvijo lastniškega deleža, ali fizično osebo, ki opravlja dejavnost, ali
-
-- zavezanec začel opravljati dejavnost na podlagi prenosa podjetja ali dela podjetja od druge osebe.
-
-(9) V prihodke po tretjem in šestem odstavku tega člena se štejejo:
-
-1. v primerih iz prejšnjega odstavka tudi:
-
-    - prihodki družbe, zavoda ali primerljive osebe po tujem pravu,
-
-    - prihodki osebe, ki je prevzela del podjetja zavezanca, in
-
-    - prihodki osebe, ki je prenesla podjetje ali del podjetja na zavezanca,
-
-doseženi v obdobju iz tretjega in šestega odstavka tega člena, pri čemer se upoštevajo prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, ter
-
-2. prihodki iz dejavnosti povezanih oseb, razen če zavezanec dokaže, da glavni ali eden od glavnih razlogov za shemo poslovanja ni izpolnjevanje pogojev za ugotavljanje davčne osnove z upoštevanjem normiranih odhodkov.
-
-(10) Za del podjetja po tem členu se šteje celota sredstev in obveznosti, ki je s poslovno organizacijskega vidika sposobna samostojno poslovati.
-
-(11) Zavezanec mora v roku, določenim z zakonom, ki ureja davčni postopek, davčni organ obvestiti o prenehanju ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov. Obvestilo učinkuje od začetka davčnega leta, za katero je davčni zavezanec obvestil davčni organ.
-
-(12) Zavezanec, ki davčnemu organu predloži obvestilo iz prejšnjega odstavka, mora za davčno leto ugotavljati davčno osnovo na podlagi dejanskih prihodkov in odhodkov in voditi ustrezne poslovne knjige, evidence in poslovno poročilo, ki jih mora voditi za ugotavljanje davčne osnove na podlagi dejanskih prihodkov in odhodkov.
-
-(13) Ne glede na prejšnji odstavek mora zavezanec za davčno leto ugotavljati davčno osnovo na podlagi dejanskih prihodkov in odhodkov ter voditi ustrezne poslovne knjige, evidence in poslovno poročilo, ki jih mora voditi za ugotavljanje davčne osnove na podlagi dejanskih prihodkov in odhodkov, če povprečje prihodkov iz dejavnosti, ugotovljenih po pravilih o računovodenju, dveh zaporednih predhodnih davčnih let presega:
-
-- 120.000 eurov in je bil v teh dveh predhodnih davčnih letih v posameznem davčnem letu v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev,
-
-- 50.000 eurov in v teh dveh predhodnih davčnih letih v posameznem davčnem letu v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, ni bil obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev,
-
-- 85.000 eurov in ne izpolnjuje pogojev iz prve in druge alineje tega odstavka,
-
-- 120.000 eurov na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodinjstva, če je zavezanec iz šestega odstavka tega člena.
-
-V prihodke po tem odstavku se štejejo tudi prihodki iz dejavnosti povezanih oseb, razen če zavezanec dokaže, da glavni ali eden od glavnih razlogov za shemo poslovanja ni izpolnjevanje pogojev za ugotavljanje davčne osnove z upoštevanjem normiranih odhodkov.
-
-(14) Pri ugotavljanju povprečja prihodkov iz dejavnosti, po pravilih o računovodenju, dveh zaporednih predhodnih davčnih let iz tretjega in trinajstega odstavka tega člena se upošteva tudi predhodno davčno leto, v katerem zavezanec ni opravljal dejavnosti, pri čemer se šteje, da so prihodki iz dejavnosti, ugotovljeni po pravilih o računovodenju, v tem davčnem letu enaki nič. Pri ugotavljanju povprečja prihodkov iz dejavnosti, po pravilih o računovodenju, dveh zaporednih predhodnih davčnih let iz šestega in trinajstega odstavka tega člena se za zavezanca iz šestega odstavka tega člena upošteva tudi predhodno davčno leto, v katerem zavezanec ni imel priglašenega ugotavljanja davčne osnove po drugem odstavku 47. člena ZDoh-2, pri čemer se šteje, da so prihodki nosilca in drugih članov kmečkega gospodinjstva iz osnovne kmetijske in osnovne gozdarske dejavnosti v tem davčnem letu enaki nič.
-
-(15) Zavezanec, ki ugotavlja davčno osnovo z upoštevanjem normiranih odhodkov, za davčno leto v davčnem obračunu razkrije znesek prihodkov, ugotovljenih po pravilih o računovodenju, ki so doseženi s posamezno povezano osebo ali z delodajalcem, s katerim je v delovnem razmerju na podlagi pogodbe o zaposlitvi.
-
-(16) Šteje se, da je zavezanec v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve neprekinjeno za polni delovni čas vsaj devet mesecev, če je bil obvezno zavarovan na podlagi samozaposlitve v skupnem trajanju najmanj 75 % minimalnega letnega sklada ur polnega zavarovalnega časa samozaposlenega.
-
-### 7. člen (stopnja dohodnine od dohodka iz dejavnosti, ki se ne všteva v letno davčno osnovo)
-
-(1) Ne glede na 135.a člen ZDoh-2 se do ustrezne ureditve v zakonu, ki ureja dohodnino, od dohodka iz dejavnosti, ki se ne všteva v letno davčno osnovo, dohodnina za davčno leto izračuna od davčne osnove, ugotovljene v skladu z določbami III.3. poglavja ZDoh-2:
-
-- če je bil zavezanec v davčnem letu, za katero se ugotavlja davčna osnova, v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev, po stopnji:
-
-<table>
-<tr><td colspan="2">Če znaša davčna osnova, za leto za katero se izračunava dohodnina, v eur</td><td>znaša dohodnina v eurih</td></tr>
-<tr><td>nad</td><td>do</td><td></td></tr>
-<tr><td></td><td>72.000</td><td>20 %</td></tr>
-<tr><td>72.000</td><td></td><td>14.400 + 35 % nad 72.000</td></tr>
-</table>
-
-- če zavezanec v davčnem letu, za katero se ugotavlja davčna osnova, v skladu z zakonom, ki ureja pokojninsko in invalidsko zavarovanje, ni bil obvezno zavarovan na podlagi samozaposlitve za polni delovni čas neprekinjeno vsaj devet mesecev, po stopnji:
-
-<table>
-<tr><td colspan="2">Če znaša davčna osnova, za leto za katero se izračunava dohodnina, v eur</td><td>znaša dohodnina v eurih</td></tr>
-<tr><td>nad</td><td>do</td><td></td></tr>
-<tr><td></td><td>33.000</td><td>20 %</td></tr>
-<tr><td>33.000</td><td></td><td>6.600 + 35 % nad 33.000</td></tr>
-</table>
-
-(2) Ne glede na prejšnji odstavek se za zavezance iz šestega odstavka prejšnjega člena dohodnina za davčno leto izračuna od davčne osnove, ugotovljene v skladu z določbami III.3. poglavja ZDoh-2, na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodinjstva, po stopnji:
-
-<table>
-<tr><td colspan="2">Če znaša davčna osnova na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodinjstva, za leto za katero se izračunava dohodnina, v eur</td><td>znaša dohodnina v eurih na nosilca in na drugega člana kmečkega gospodinjstva, ki je vključen v obvezno pokojninsko in invalidsko zavarovanje kot kmet oziroma član kmečkega gospodinjstva</td></tr>
-<tr><td>nad</td><td>do</td><td></td></tr>
-<tr><td></td><td>72.000</td><td>20 %</td></tr>
-<tr><td>72.000</td><td></td><td>14.400 + 35 % nad 72.000</td></tr>
-</table>
-
-(3) Dohodnina, izračunana po stopnjah iz tega člena, se šteje za dokončni davek.
+### 7. člen (črtan)
 
 ## IV. NADZOR
 
 ### 8. člen (nadzor)
 
-Nadzor nad izvajanjem 2. in 3. člena tega zakona opravlja Inšpektorat Republike Slovenije za delo, nadzor nad izvajanjem 4., 5., 6. in 7. člena tega zakona pa Finančna uprava Republike Slovenije.
+Nadzor nad izvajanjem 2. in 3. člena tega zakona opravlja Inšpektorat Republike Slovenije za delo, nadzor nad izvajanjem 4. in 5. člena tega zakona pa Finančna uprava Republike Slovenije.
 
 ## V. KAZENSKE DOLOČBE
 
@@ -269,16 +179,12 @@ Zimski regres, prejet za leto 2025, se ne šteje v dohodek pri uveljavljanju pra
 
 (9) Zimski dodatek za leto 2025 se izplača le na podlagi tega zakona.
 
-### 19. člen (uporaba 23. člena ZDoh-2AB)
+### 19. člen (črtan)
 
-Določba b) točke 23. člena Zakona o spremembah in dopolnitvah Zakona o dohodnini (Uradni list RS, št. 104/24) se ne uporablja za davčno leto 2026.
-
-### 20. člen (uporaba 6. člena tega zakona)
-
-Za izvajanje določb četrtega odstavka 58. člena, 59. člena, drugega in šestega odstavka 60. člena, prvega odstavka 67. člena in drugega odstavka 68. člena ZDoh-2 se namesto tretjega, četrtega, šestega in sedmega odstavka 48. člena ZDoh-2 uporabljajo določbe tretjega, četrtega, šestega in sedmega odstavka 6. člen tega zakona.
+### 20. člen (črtan)
 
 ### 21. člen (začetek veljavnosti)
 
 (1) Ta zakon začne veljati naslednji dan po objavi v Uradnem listu Republike Slovenije.
 
-(2) Določbe 6. in 7. člena tega zakona se uporabljajo za davčna leta, ki se začnejo od vključno 1. januarja 2026. Do začetka uporabe 6. in 7. člena tega zakona se uporabljata 48. in 135.a člen Zakona o dohodnini (Uradni list RS, št. 13/11 – uradno prečiščeno besedilo, 9/11 – ZUKD-1, 9/12 – odl. US, 24/12, 30/12, 40/12 – ZUJF, 75/12, 94/12, 96/13, 29/14 – odl. US, 50/14, 23/15, 55/15, 63/16, 69/17, 21/19, 28/19, 66/19, 39/22, 132/22 – odl. US, 158/22, 131/23 – ZORZFS, 104/24, 22/25 – ZZZRO-1 in 40/25 – ZINR).
+(2) **(črtan)**

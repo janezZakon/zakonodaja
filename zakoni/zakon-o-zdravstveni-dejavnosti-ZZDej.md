@@ -6,6 +6,13 @@ pisrs_id: ZAKO214
 npb: 36
 status: Veljaven predpis
 besedilo_pridobljeno: 2026-12-03
+spremembe:
+  - kratica: ZIURS
+    naslov: Zakon o interventnih ukrepih za razvoj Slovenije
+    epa: 15-X
+    sprejet_v_dz: 2026-05-11
+    status: sprejet, pred zakonodajnim referendumom (6. 12. 2026)
+    clenovi: 27.–34. člen
 ---
 
 # Zakon o zdravstveni dejavnosti (ZZDej)
@@ -51,6 +58,8 @@ besedilo_pridobljeno: 2026-12-03
 > - Zakon o zagotavljanju kakovosti v zdravstvu - ZZKZ (Uradni list RS, št. 102/24 z dne 3. 12. 2024),
 > - Zakon o spremembah in dopolnitvah Zakona o zdravstveni dejavnosti – ZZDej-N (Uradni list RS, št. 32/25 z dne 6. 5. 2025),
 > - Odločbo o ugotovitvi, da sta prva in druga poved prvega odstavka 53.b člena Zakona o zdravstveni dejavnosti, kolikor se nanašata na zdravstvenega delavca, v neskladju z Ustavo, in o ugotovitvi, da 7. točka prvega odstavka 44.f člena in prvi odstavek 53.c člena Zakona o zdravstveni dejavnosti, kolikor se nanaša na zdravstvenega delavca, ki posluje kot samostojni posameznik, nista v neskladju z Ustavo (Uradni list RS, št. 112/25 z dne 29. 12. 2025).
+>
+> **Spremembe, ki jih to besedilo vključuje poleg zgoraj navedenega prečiščenega besedila:** Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS, EPA 15-X), sprejet v Državnem zboru 11. 5. 2026, pred zakonodajnim referendumom 6. 12. 2026 – v Uradnem listu RS še ni objavljen. Uveljavljeni so naslednji členi ZIURS: 27.–34. člen.
 
 ---
 
@@ -80,7 +89,7 @@ Zdravstvena dejavnost na sekundarni in terciarni ravni obsega tudi dejavnost jav
 
 Izvajalci zdravstvene dejavnosti so pravne in fizične osebe, ki so pridobile dovoljenje ministrstva, pristojnega za zdravje, za opravljanje zdravstvene dejavnosti iz prvega odstavka 3.a člena tega zakona.
 
-Javna zdravstvena služba je celovit sistem javne skrbi za zdravje prebivalstva in obsega zdravstvene storitve, katerih trajno, usklajeno in nemoteno opravljanje zagotavljajo v javnem interesu država in samoupravne lokalne skupnosti, in ki se, temelječe na načelu solidarnosti in enakopravnega dostopa, v skladu s predpisi, ki urejajo zdravstveno varstvo in zdravstveno zavarovanje, v celoti ali deloma financirajo iz javnih sredstev, predvsem iz obveznega zdravstvenega zavarovanja. Nadzor nad izvajanjem javne zdravstvene službe se opravlja v skladu s 76. členom tega zakona, nadzor nad gospodarno rabo javnih sredstev pa v skladu z zakonom, ki ureja javne finance. Zdravstvene storitve, ki jih izvajajo javni zdravstveni zavodi in drugi javni zavodi iz šestega odstavka 8. člena tega zakona (v nadaljnjem besedilu: javni zavodi) in koncesionarji v okviru koncesijske dejavnosti, se izvajajo na nepridobiten način in z namenom varstva integritete namensko zbranih sredstev tako, da presežek prihodkov nad odhodki ta javni zavod oziroma koncesionar porabi za opravljanje in razvoj zdravstvene dejavnosti, in sicer za investicije v prostore in opremo (z namenom nenehnega izboljševanja kakovosti in varnosti zdravstvene obravnave), za stroške usposabljanja in stalnega izpopolnjevanja ter plač zaposlenih ali za tekoče stroške poslovanja.
+Javna zdravstvena služba je celovit sistem javne skrbi za zdravje prebivalstva in obsega zdravstvene storitve, katerih trajno, usklajeno in nemoteno opravljanje zagotavljajo v javnem interesu država in samoupravne lokalne skupnosti, in ki se, temelječe na načelu solidarnosti in enakopravnega dostopa, v skladu s predpisi, ki urejajo zdravstveno varstvo in zdravstveno zavarovanje, v celoti ali deloma financirajo iz javnih sredstev, predvsem iz obveznega zdravstvenega zavarovanja. Nadzor nad izvajanjem javne zdravstvene službe se opravlja v skladu s 76. členom tega zakona, nadzor nad gospodarno rabo javnih sredstev pa v skladu z zakonom, ki ureja javne finance. Zdravstvene storitve, ki jih izvajajo javni zdravstveni zavodi in drugi javni zavodi iz šestega odstavka 8. člena tega zakona (v nadaljnjem besedilu: javni zavodi) se izvajajo na nepridobiten način in z namenom varstva integritete namensko zbranih sredstev tako, da presežek prihodkov nad odhodki ta javni zavod porabi za opravljanje in razvoj zdravstvene dejavnosti, in sicer za investicije v prostore in opremo (z namenom nenehnega izboljševanja kakovosti in varnosti zdravstvene obravnave), za stroške usposabljanja in stalnega izpopolnjevanja ter plač zaposlenih ali za tekoče stroške poslovanja.
 
 Podrobnejša navodila v zvezi z razmejitvijo vrst prihodkov in odhodkov po opravljenih storitvah v okviru javne zdravstvene službe in tržne dejavnosti, ki jo opravljajo javni zdravstveni zavodi in koncesionarji, določi minister, pristojen za zdravje.
 
@@ -136,7 +145,7 @@ Odgovorni nosilec zdravstvene dejavnosti izpolnjuje naslednja merila:
 
 - ni pravnomočno obsojen zaradi naklepnega kaznivega dejanja ali kaznivega dejanja, storjenega iz malomarnosti, zoper življenje in telo, spolno nedotakljivost ali človekovo zdravje, ali ni pravnomočno obsojen na nepogojno kazen zapora v trajanju več kot šest mesecev za katerokoli kaznivo dejanje, storjeno pri delu ali v zvezi z delom, ki se preganja po uradni dolžnosti, kar dokazuje s potrdilom iz kazenske evidence, ki ne sme biti starejše od treh mesecev, ali pa ministrstvu, pristojnemu za zdravje, predloži izjavo, s katero mu dovoljuje pridobitev teh podatkov iz uradnih evidenc,
 
-- ima najmanj dve leti delovnih izkušenj po izpolnitvi pogojev za samostojno opravljanje dela v zdravstveni dejavnosti, in sicer z vodenjem ali sodelovanjem v zdravstvenem timu.
+- **(črtana)**.
 
 Odgovornega nosilca zdravstvene dejavnosti v javnem zavodu, kadar ta ni tudi strokovni direktor javnega zdravstvenega zavoda ali strokovni vodja javnega zavoda iz šestega odstavka 8. člena tega zakona, določi direktor zavoda.
 
@@ -285,38 +294,6 @@ Mrežo javne zdravstvene službe na primarni ravni zagotavlja samoupravna lokaln
 Mrežo službe nujne medicinske pomoči zagotavlja Republika Slovenija, razen kadar se zagotavlja v obliki satelitskega urgentnega centra in dežurnih mest, ko jo zagotavlja samoupravna lokalna skupnost.
 
 Mrežo javne zdravstvene službe na sekundarni in terciarni ravni zagotavlja Republika Slovenija.
-
-Javni zavodi se lahko za opravljanje skupnih zadev in uresničevanje skupnih interesov s soglasjem ustanoviteljev in v skladu z aktom o ustanovitvi in statutom na območju zdravstvene regije, kjer ima javni zavod sedež, oziroma sosednje zdravstvene regije, znotraj posamezne ravni zdravstvene dejavnosti in med posameznimi ravnmi zdravstvene dejavnosti povezujejo v skupnosti zavodov za opravljanje:
-
-- skupnih podpornih zadev,
-
-- skupnih podpornih zdravstvenih dejavnosti.
-
-Ne glede na prejšnji odstavek lahko javni zavodi za namen celostne zdravstvene obravnave in boljše dostopnosti do zdravstvenih storitev pogodbeno sodelujejo na način sklenitve:
-
-a) pogodbe o medsebojnem sodelovanju dveh ali več javnih zavodov v skladu s pravili obligacijskega prava, na podlagi katere ne pride do prenosa programa ali dela programa, dogovorjenega z Zavodom za zdravstveno zavarovanje Slovenije, in katere predmet je lahko:
-
-- občasno oziroma začasno izvajanje zdravstvenih storitev zaradi nadomeščanja začasno odsotnih zdravstvenih delavcev oziroma zdravstvenih sodelavcev ali zaradi nepričakovanega povečanega obsega dela ali zaradi zagotovitve polne realizacije programa ali vključevanja v program neprekinjenega zdravstvenega varstva v skladu z 51.a členom tega zakona, v imenu in na račun drugega javnega zavoda, in sicer ne glede na zakon, ki ureja trg dela, na način sklepanja podjemnih pogodb v skladu s 53.c členom tega zakona oziroma pogodb o zaposlitvi s krajšim delovnim časom v skladu z zakonom, ki ureja delovna razmerja, pri čemer se taka zaposlitev sklene za določen čas, v času trajanja te pogodbe o zaposlitvi pa pravice, obveznosti in odgovornosti iz delovnega razmerja pri matičnem delodajalcu v tem obsegu mirujejo,
-
-- zagotavljanje prostora in opreme v skladu z zakonom, ki ureja stvarno premoženje države in samoupravnih lokalnih skupnosti, zaradi pomanjkanja lastnih prostorov in opreme zaradi morebitnih okvar ali za namen lažje dostopnosti zdravstvenih storitev pacientov bližje njihovemu prebivališču, o čemer obvesti ministrstvo, pristojno zdravje, ki po uradni dolžnosti zaradi spremembe lokacije izvajanja zdravstvene dejavnosti izda spremembo dovoljenja iz 3.a člena tega zakona,
-
-- zagotavljanje podpornih zdravstvenih dejavnosti iz druge alineje prejšnjega odstavka, ki se izvajajo kot del celostne zdravstvene obravnave,
-
-b) podjemne ali druge civilno pravne pogodbe (v nadaljnjem besedilu: podjemna pogodba) javnega zavoda z zdravstvenim delavcem oziroma zdravstvenim sodelavcem v skladu s prvim odstavkom 53.c člena tega zakona,
-
-c) pogodbe o zaposlitvi s krajšim delovnim časom, vključno z dopolnilnim delom, za največ 40 odstotkov polnega delovnega časa, javnega zdravstvenega zavoda, ki ima pridobljen naziv kliničnosti iz 18. člena tega zakona, z zdravnikom ali zobozdravnikom, ki ni zaposlen v okviru mreže javne zdravstvene službe, če gre za zdravnika ali zobozdravnika, ki je pridobil naziv svetnik ali višji svetnik, za največ 12 mesecev, pri čemer nabor zdravstvenih storitev, ki jih, upoštevajoč njihovo naravo, zahtevnost in kompleksnost, lahko opravlja zdravnik oziroma zobozdravnik iz te točke, določi minister, pristojen za zdravje,
-
-č) pogodbe o zaposlitvi s polnim ali krajšim delovnim časom, vključno z dopolnilnim delom, javnega zavoda z zdravstvenim delavcem oziroma zdravstvenim sodelavcem, ki je zaposlen pri koncesionarju, če pri koncesionarju opravlja zgolj koncesijsko dejavnost, za največ 12 mesecev v skladu z zahtevami glede dnevnega in tedenskega počitka iz 52.c člena tega zakona, pri čemer javni zavod tako pogodbo odpove brez odpovednega roka (izredna odpoved), če se tekom delovnega razmerja ugotovi, da zaposleni pri koncesionarju opravlja zdravstvene storitve v okviru tržne dejavnosti v nasprotju z 18. točko prvega odstavka 44.f člena tega zakona, za zdravstvenega delavca oziroma zdravstvenega sodelavca, ki mu je bila pogodba o zaposlitvi izredno odpovedana v skladu s to točko, pa velja prepoved sklepanja pogodbe z javnim zavodom na podlagi te točke v šestih mesecih od odpovedi ne glede na izpolnjevanje drugih pogojev,
-
-d) pogodbe o zaposlitvi s polnim ali krajšim delovnim časom, vključno z dopolnilnim delom, javnega zavoda z zdravstvenim delavcem oziroma zdravstvenim sodelavcem, ki je zaposlen pri drugem javnem zavodu, v skladu z zahtevami glede dnevnega in tedenskega počitka iz 52.c člena tega zakona, če pred sklenitvijo te pogodbe javnemu zavodu predloži soglasje iz 53.b člena tega zakona, pri čemer javni zavod tako pogodbo odpove brez odpovednega roka (izredna odpoved), če tekom delovnega razmerja pride do preklica soglasja v skladu z osmim odstavkom 53.b člena tega zakona, za zdravstvenega delavca oziroma zdravstvenega sodelavca, ki mu je bila pogodba o zaposlitvi izredno odpovedana v skladu s to točko, pa velja prepoved sklepanja pogodbe z javnim zavodom na podlagi te točke v šestih mesecih od odpovedi ne glede na izpolnjevanje drugih pogojev,
-
-e) pogodbe o medsebojnem sodelovanju izvajalca neprekinjenega zdravstvenega varstva iz drugega odstavka 53. člena tega zakona s koncesionarjem, ki je izvajalec zdravstvene dejavnosti, ne glede na zakon, ki ureja trg dela, za potrebe vključevanja zdravstvenih delavcev, zaposlenih pri njem, v program neprekinjenega zdravstvenega varstva iz 51.a člena tega zakona v skladu s pravili obligacijskega prava.
-
-Glede višine plačila na podlagi pogodbe iz prejšnjega odstavka se smiselno uporabi četrti odstavek 53.c člena tega zakona, pri čemer velja, da lahko javni zavod plača izvajanje posamezne vrste zdravstvene dejavnosti ali vrste zdravstvenih storitev drugemu izvajalcu zdravstvene dejavnosti največ do višine, do katere je upravičen, če bi te storitve opravil sam na podlagi pogodbe o financiranju zdravstvene dejavnosti oziroma do višine, ki jo določa cenik Zavoda za zdravstveno zavarovanje Slovenije.
-
-Javni zavod vodi evidenco o sklenjenih pogodbah iz osmega odstavka tega člena in o tem poroča svetu zavoda in ministrstvu, pristojnemu za zdravje, v skladu s 53.c členom tega zakona.
-
-Javni zdravstveni zavod na terciarni ravni zdravstvene dejavnosti se pod pogoji iz sedmega in osmega odstavka tega člena lahko povezuje tudi izven območja posamezne zdravstvene regije.
 
 ##### 6. člen
 
@@ -814,23 +791,21 @@ Direktor javnega zdravstvenega zavoda mora izpolnjevati naslednje pogoje:
 
 6. ni pravnomočno obsojen ali zoper njega ni vložena pravnomočna obtožnica ali na podlagi obtožnega predloga razpisana glavna obravnava za kaznivo dejanje zoper gospodarstvo, kaznivo dejanje zoper pravni promet oziroma kaznivo dejanje zoper uradno dolžnost,
 
-7. ni izvajalec zdravstvene dejavnosti in nima soglasja za opravljanje zdravstvenih storitev iz prvega odstavka 53.b člena tega zakona ali soglasja za sklenitev pogodbe o zaposlitvi s krajšim delovnim časom (vključno z dopolnilnim delom) pri koncesionarju,
+7. nima poslovnega deleža v pravni osebi, s katero javni zdravstveni zavod poslovno sodeluje ali ki bi predstavljala konkurenco javnemu zdravstvenemu zavodu, v katerem opravlja funkcijo,
 
-8. nima poslovnega deleža v pravni osebi, s katero javni zdravstveni zavod poslovno sodeluje ali ki bi predstavljala konkurenco javnemu zdravstvenemu zavodu, v katerem opravlja funkcijo,
+8. ni član organa vodenja ali upravljanja oziroma nadzora drugega javnega zavoda ali gospodarske družbe,
 
-9. ni član organa vodenja ali upravljanja oziroma nadzora drugega javnega zavoda ali gospodarske družbe,
+9. nima ali v zadnjih šestih mesecih ni imel funkcije v ministrstvu, pristojnem za zdravje, Vladi Republike Slovenije, Državnem zboru Republike Slovenije ali politični stranki, na katero je bil voljen, in v času trajanja mandata ni predstavnik sindikata s področja zdravstva,
 
-10. nima ali v zadnjih šestih mesecih ni imel funkcije v ministrstvu, pristojnem za zdravje, Vladi Republike Slovenije, Državnem zboru Republike Slovenije ali politični stranki, na katero je bil voljen, in v času trajanja mandata ni predstavnik sindikata s področja zdravstva,
+10. ga odlikuje osebna integriteta in poslovna etičnost ter Komisija za preprečevanje korupcije zanj s pravnomočnim aktom ni ugotovila kršitev integritete, kot jo opredeljuje zakon, ki ureja integriteto in preprečevanje korupcije.
 
-11. ga odlikuje osebna integriteta in poslovna etičnost ter Komisija za preprečevanje korupcije zanj s pravnomočnim aktom ni ugotovila kršitev integritete, kot jo opredeljuje zakon, ki ureja integriteto in preprečevanje korupcije.
-
-Če sta poslovodna funkcija in funkcija strokovnega vodenja javnega zdravstvenega zavoda ločeni, vodi strokovno delo javnega zdravstvenega zavoda strokovni direktor javnega zdravstvenega zavoda, ki ga imenuje in razrešuje svet zavoda. Strokovni direktor javnega zdravstvenega zavoda mora izpolnjevati pogoje za direktorja javnega zdravstvenega zavoda iz 1., 2., 4., 6., 7., 8., 9., 10. in 11. točke prejšnjega odstavka ter:
+Če sta poslovodna funkcija in funkcija strokovnega vodenja javnega zdravstvenega zavoda ločeni, vodi strokovno delo javnega zdravstvenega zavoda strokovni direktor javnega zdravstvenega zavoda, ki ga imenuje in razrešuje svet zavoda. Strokovni direktor javnega zdravstvenega zavoda mora izpolnjevati pogoje za direktorja javnega zdravstvenega zavoda iz 1., 2., 4., 6., 7., 8., 9., in 10. točke prejšnjega odstavka ter:
 
 - imeti vsaj pet let delovnih izkušenj v zdravstveni dejavnosti, od tega najmanj dve leti na vodilnih oziroma vodstvenih delovnih mestih;
 
 - biti zdravnik ustrezne specialnosti, pri čemer zdravniška specializacija ustreza vrsti zdravstvene dejavnosti, ki jo opravlja javni zdravstveni zavod.
 
-Pogoje iz 6., 7., 8., 9. in 10. točke drugega odstavka tega člena kandidat za direktorja javnega zdravstvenega zavoda dokazuje z izjavo, pogoj iz 11. točke drugega odstavka tega člena pa z ustno izjavo v okviru razgovora oziroma osebne predstavitve v postopku javnega razpisa.
+Pogoje iz 6., 7., 8., in 9. točke drugega odstavka tega člena kandidat za direktorja javnega zdravstvenega zavoda dokazuje z izjavo, pogoj iz 10. točke drugega odstavka tega člena pa z ustno izjavo v okviru razgovora oziroma osebne predstavitve v postopku javnega razpisa.
 
 Direktor javnega zdravstvenega zavoda oziroma strokovni direktor javnega zdravstvenega zavoda pri svojem delu ravna s skrbnostjo dobrega strokovnjaka.
 
@@ -1176,8 +1151,6 @@ Koncesija se podeli, če koncedent ugotovi, da javni zdravstveni zavod ne more z
 
 Koncesija, ne glede na zakon, ki ureja javno zasebno partnerstvo, ni predmet dedovanja, prodaje, prenosa ali druge oblike pravnega prometa. Pravni posel v nasprotju s prejšnjim stavkom je ničen. Koncesija je vezana na izvajalca zdravstvene dejavnosti, njegov pravni status in dejanskega lastnika v času izdaje koncesijske odločbe. Če se pravni status oziroma dejanski lastnik izvajalca zdravstvene dejavnosti v času trajanja koncesijskega razmerja spremeni, se koncesija odvzame.
 
-Koncesija je vezana na obseg podeljene koncesijske dejavnosti, kot je določen s koncesijsko odločbo. Koncesionar lahko izvaja zdravstveno dejavnost izven obsega podeljene koncesijske dejavnosti le kot tržno dejavnost v skladu z dovoljenjem za opravljanje zdravstvene dejavnosti in v skladu s pogoji iz 3., 4. in 5. točke drugega odstavka 31. člena tega zakona.
-
 Dejanski lastnik iz tretjega odstavka tega člena je fizična oseba, ki je končni lastnik koncesionarja ali ga nadzira ali kako drugače obvladuje, ali fizična oseba, v imenu katere se vrsta zdravstvene dejavnosti, ki je predmet koncesije, opravlja.
 
 Za koncesije po tem zakonu, vključno z ureditvijo pravnega varstva, se uporablja zakon, ki ureja javno zasebno partnerstvo, če s tem zakonom posamezno vprašanje ni posebej urejeno.
@@ -1346,33 +1319,31 @@ S koncesijsko pogodbo koncedent in koncesionar uredita medsebojna razmerja v zve
 
 6. razloge, pogoje in druge medsebojne pravice in obveznosti zaradi predčasne odpovedi koncesijske pogodbe,
 
-7. omejitev, da se koncesijski program izvaja le z zdravstvenimi delavci in zdravstvenimi sodelavci, zaposlenimi pri koncesionarju, razen za primer začasnega nadomeščanja koncesionarja oziroma pri njem zaposlenih, ko se lahko sklene podjemna pogodba z zdravstvenim delavcem ali zdravstvenim sodelavcem, zaposlenim pri izvajalcu zdravstvene dejavnosti v ali izven mreže javne zdravstvene službe, javnim zavodom ali z zasebnim zdravstvenim delavcem iz 35. člena tega zakona, ne pa z zdravstvenim delavcem ali zdravstvenim sodelavcem, ki posluje kot samostojni podjetnik posameznik,
+7. pravice in obveznosti koncedenta in koncesionarja v času trajanja in po poteku koncesijske pogodbe,
 
-8. pravice in obveznosti koncedenta in koncesionarja v času trajanja in po poteku koncesijske pogodbe,
+8. obveznost in način poročanja koncedentu o opravljanju koncesijske dejavnosti,
 
-9. obveznost in način poročanja koncedentu o opravljanju koncesijske dejavnosti,
+9. obveznost koncesionarja, da vodi ločene računovodske evidence in poroča v skladu s prvim in drugim odstavkom 44.h člena tega zakona,
 
-10. obveznost koncesionarja, da vodi ločene računovodske evidence in poroča v skladu s prvim in drugim odstavkom 44.h člena tega zakona,
+10. obveznost vzpostavitve vseh oblik notranjega nadzora ter sistema kakovosti v zdravstvu,
 
-11. obveznost vzpostavitve vseh oblik notranjega nadzora ter sistema kakovosti v zdravstvu,
+11. medsebojna razmerja v zvezi z morebitno škodo, povzročeno z opravljanjem ali neopravljanjem koncesijske dejavnosti,
 
-12. medsebojna razmerja v zvezi z morebitno škodo, povzročeno z opravljanjem ali neopravljanjem koncesijske dejavnosti,
+12. obveznost koncesionarja, da zagotovi hrambo zdravstvene dokumentacije pacientov in krije morebitne stroške te hrambe,
 
-13. obveznost koncesionarja, da zagotovi hrambo zdravstvene dokumentacije pacientov in krije morebitne stroške te hrambe,
+13. obveznost koncesionarja ter zdravstvenih delavcev in zdravstvenih sodelavcev, zaposlenih pri njem, da se vključijo v program zagotavljanja neprekinjenega zdravstvenega varstva iz 51.a člena tega zakona, če gre za zdravstveno dejavnost, ki se izvaja v okviru neprekinjenega zdravstvenega varstva,
 
-14. obveznost koncesionarja ter zdravstvenih delavcev in zdravstvenih sodelavcev, zaposlenih pri njem, da se vključijo v program zagotavljanja neprekinjenega zdravstvenega varstva iz 51.a člena tega zakona, če gre za zdravstveno dejavnost, ki se izvaja v okviru neprekinjenega zdravstvenega varstva,
+14. obveznost koncesionarja, da sprejema vse paciente, ki pri njem uveljavljajo pravico do zdravstvene storitve iz obveznega zdravstvenega zavarovanja, ne glede na njihovo zdravstveno stanje, pri čemer take paciente v primeru obstoja čakalne dobe uvrsti na čakalni seznam v skladu z zakonom, ki ureja naročanje in upravljanje čakalnih seznamov, oziroma odkloni v primeru preseganja povprečnega števila opredeljenih v skladu s predpisi, ki urejajo zdravstveno zavarovanje,
 
-15. obveznost koncesionarja, da sprejema vse paciente, ki pri njem uveljavljajo pravico do zdravstvene storitve iz obveznega zdravstvenega zavarovanja, ne glede na njihovo zdravstveno stanje, pri čemer take paciente v primeru obstoja čakalne dobe uvrsti na čakalni seznam v skladu z zakonom, ki ureja naročanje in upravljanje čakalnih seznamov, oziroma odkloni v primeru preseganja povprečnega števila opredeljenih v skladu s predpisi, ki urejajo zdravstveno zavarovanje,
+15. prepoved prenosa koncesije na tretjo osebo,
 
-16. prepoved prenosa koncesije na tretjo osebo,
+16. način zagotavljanja nadomeščanja med začasno odsotnostjo koncesionarja ter zdravstvenih delavcev in zdravstvenih sodelavcev, zaposlenih pri njem, vključno za primer vključevanja v program zagotavljanja neprekinjenega zdravstvenega varstva v skladu z 51.a členom tega zakona, in obveznost obveščanja pacientov o tem,
 
-17. način zagotavljanja nadomeščanja med začasno odsotnostjo koncesionarja ter zdravstvenih delavcev in zdravstvenih sodelavcev, zaposlenih pri njem, vključno za primer vključevanja v program zagotavljanja neprekinjenega zdravstvenega varstva v skladu z 51.a členom tega zakona, in obveznost obveščanja pacientov o tem,
+17. obveznost koncesionarja, da storitve iz tržne dejavnosti opravlja v času, ki ni namenjen koncesijski dejavnosti, razen kadar je tržni del storitve mogoče opraviti istočasno oziroma s standardom, ki presega s predpisi s področja zdravstvenega zavarovanja priznani standard (npr. uporaba nadstandardnega materiala v primeru storitve iz obveznega zdravstvenega zavarovanja), pri čemer se ordinacijski čas, namenjen opravljanju tržne dejavnosti, določi v ceniku, ki ga objavi na svojih spletnih straneh in na vidnem mestu v čakalnici oziroma svojem običajnem oglasnem mestu,
 
-18. obveznost koncesionarja, da storitve iz tržne dejavnosti opravlja v času, ki ni namenjen koncesijski dejavnosti, razen kadar je tržni del storitve mogoče opraviti istočasno oziroma s standardom, ki presega s predpisi s področja zdravstvenega zavarovanja priznani standard (npr. uporaba nadstandardnega materiala v primeru storitve iz obveznega zdravstvenega zavarovanja), pri čemer se ordinacijski čas, namenjen opravljanju tržne dejavnosti, določi v ceniku, ki ga objavi na svojih spletnih straneh in na vidnem mestu v čakalnici oziroma svojem običajnem oglasnem mestu,
+18. meri dnevno delovno obremenitev zaposlenih v skladu z 51.a členom tega zakona za zdravstvene storitve, ki so predmet koncesije,
 
-19. meri dnevno delovno obremenitev zaposlenih v skladu z 51.a členom tega zakona za zdravstvene storitve, ki so predmet koncesije,
-
-20. na zahtevo koncedenta naroči zunanjo revizijo vodenja ločene računovodske evidence glede opravljanja koncesijske dejavnosti, ki se izvede na stroške koncesionarja.
+19. na zahtevo koncedenta naroči zunanjo revizijo vodenja ločene računovodske evidence glede opravljanja koncesijske dejavnosti, ki se izvede na stroške koncesionarja.
 
 V primeru neskladja med koncesijsko odločbo in koncesijsko pogodbo velja ureditev, kot je določena v koncesijski odločbi.
 
@@ -1666,119 +1637,89 @@ Kadar zdravstveni delavec, zaposlen pri izvajalcu zdravstvene dejavnosti, ki ni 
 
 ##### 53.b člen
 
-Zdravstveni delavec oziroma zdravstveni sodelavec, ki je polni ali krajši delovni čas zaposlen pri enem ali več javnih zavodih, lahko sklene pogodbo o zaposlitvi za krajši delovni čas od polnega ali podjemno pogodbo iz 53.c člena tega zakona za opravljanje zdravstvenih storitev le pri izvajalcu zdravstvene dejavnosti ali kot izvajalec zdravstvene dejavnosti v obliki zasebnega zdravstvenega delavca iz 35. člena tega zakona v okviru mreže javne zdravstvene službe, in sicer na podlagi predhodnega pisnega soglasja delodajalca. Opravljanje zdravstvenih storitev v okviru tržne dejavnosti je zdravstvenemu delavcu oziroma zdravstvenemu sodelavcu iz prejšnjega stavka dovoljeno le pri javnem zavodu, pri katerem je zaposlen, na podlagi podjemne pogodbe pri javnem zavodu ali zaposlitve oziroma podjemne pogodbe pri koncesionarju pa le, kadar je storitev iz tržne dejavnosti mogoče opraviti istočasno oziroma s standardom, ki presega s predpisi s področja zdravstvenega zavarovanja priznani standard. Delodajalec izda soglasje na podlagi pisne vloge zdravstvenega delavca oziroma zdravstvenega sodelavca, ki ji predloži obrazloženo pozitivno mnenje vodje oddelka oziroma osebe, ki je pristojna za organizacijo dela zdravstvenega delavca oziroma zdravstvenega sodelavca, v katerem ta z analizo dnevne delovne obremenitve iz 51.b člena tega zakona potrjuje izkazano polno delovno obremenitev v rednem delovnem času in izpolnjevanje pogojev iz četrtega odstavka tega člena. Če soglasje iz tega odstavka ni izdano v roku 30 dni od prejema vloge, se šteje, da soglasje ni podano. Zdravstveni delavec oziroma zdravstveni sodelavec iz tega odstavka mora pridobiti soglasje delodajalca na način, kot ga določa ta člen, tudi v primeru, ko namerava zdravstvene storitve opravljati v tujini v okviru mreže javne zdravstvene službe ali izven nje.
+Zdravstveni delavec oziroma zdravstveni sodelavec, ki je zaposlen v javnem zavodu, lahko zdravstvene storitve pri drugem izvajalcu zdravstvene dejavnosti ali kot izvajalec zdravstvene dejavnosti opravlja le na podlagi predhodnega pisnega soglasja delodajalca. Soglasje izda direktor javnega zavoda na podlagi pisne vloge zdravstvenega delavca za največ 12 mesecev. Direktor javnega zavoda mora o vlogi odločiti v 30 dneh od njenega prejema, sicer se šteje, da je soglasje podano.
 
-Soglasje iz prejšnjega odstavka se lahko izda le za zdravstvenega delavca oziroma zdravstvenega sodelavca, za katerega javni zavod vodi analizo dnevne delovne obremenitve za redni delovni čas najmanj tri zaporedne mesece pred odločanjem o izdaji soglasja in celotno obdobje veljavnosti tega soglasja.
+Zdravstveni delavec oziroma zdravstveni sodelavec iz prejšnjega odstavka, ki je v javnem zavodu zaposlen za polni delovni čas, lahko opravlja zdravstvene storitve pri drugem izvajalcu zdravstvene dejavnosti ali kot izvajalec zdravstvene dejavnosti največ v obsegu osem ur na teden, ta časovna omejitev pa se lahko upošteva tudi kot povprečna časovna omejitev v obdobju šestih mesecev. V to omejitev se šteje tudi delo v obliki dopolnilnega delovnega razmerja. V primeru zaposlitve za krajši delovni čas se osem urna omejitev nanaša na delo, ki presega obseg dela, ki ustreza polnemu delovnemu času.
 
-Soglasje iz prvega odstavka tega člena se lahko izda za največ osem ur na teden, pri čemer se ta časovna omejitev upošteva kot povprečna časovna omejitev v obdobju šestih mesecev, in največ 12 mesecev. V primeru zaposlitve za krajši delovni čas se omejitev na največ osem ur na teden nanaša na delo, ki presega obseg dela, ki ustreza polnemu delovnemu času. Po preteku tega obdobja se istemu zdravstvenemu delavcu oziroma zdravstvenemu sodelavcu lahko izda novo soglasje v skladu s postopkom in pogoji iz tega člena.
+Soglasje iz prvega odstavka tega člena se zdravstvenemu delavcu oziroma zdravstvenemu sodelavcu izda, če:
 
-Soglasje iz prvega odstavka tega člena javni zavod izda, če:
+- s tem ne bo povzročena škoda javnemu zavodu oziroma motnja pri opravljanju dejavnosti javnega zavoda,
 
-1. s tem ne bo povzročena škoda javnemu zavodu oziroma motnja pri opravljanju javne zdravstvene službe tega javnega zavoda,
+- javni zavod sam nima potrebe po dodatnem, dopolnilnem delu oziroma delu, ki presega obveznost iz polnega delovnega časa zdravstvenega delavca,
 
-2. javni zavod sam nima potrebe po dodatnem, dopolnilnem delu oziroma delu, ki presega obveznost iz polnega delovnega časa zdravstvenega delavca oziroma zdravstvenega sodelavca, pri čemer se šteje, da javni zavod potrebo po tem delu ima, če kadarkoli v obdobju izdanega soglasja za istovrstne zdravstvene storitve, ki ne vključujejo zdravstvenih storitev iz petega odstavka tega člena, sklene podjemno pogodbo iz 53.c člena tega zakona z zdravstvenim delavcem oziroma zdravstvenim sodelavcem, ki ni zaposlen pri njem, razen če gre za pogodbeno sodelovanje z upokojenim zdravstvenim delavcem oziroma zdravstvenim sodelavcem oziroma za uvajanje nove zdravstvene tehnologije,
+- zdravstveni delavec oziroma zdravstveni sodelavec v celoti izvršuje svoje delovne obveznosti glede količine in vrste opravljenih zdravstvenih storitev, določenih s pogodbo o zaposlitvi in normativi ter standardi dela pri svojem delodajalcu,
 
-3. zdravstveni delavec oziroma zdravstveni sodelavec v celoti izvršuje svoje delovne obveznosti glede količine in vrste opravljenih zdravstvenih storitev, določenih s pogodbo o zaposlitvi in standardi dela pri svojem delodajalcu, pri čemer se šteje, da kot minimalni standard v tem javnem zavodu velja standard, določen v kolektivni pogodbi s področja zdravstva, če tega za posamezni poklic ni, pa kot znaša povprečje dnevne delovne obremenitve, ugotovljene za zdravstvene delavce oziroma zdravstvene sodelavce posameznega poklica in organizacijske enote javnega zavoda,
+- zdravstveni delavec oziroma zdravstveni sodelavec ne odklanja nadurnega dela, pripravljenosti in morebitnih drugih oblik dela pri delodajalcu in
 
-4. zdravstveni delavec oziroma zdravstveni sodelavec ne zavrača vključitve oziroma sodelovanja v akcijskem programu za odpravo čakalnih dob v okviru tega javnega zavoda,
+- zdravstvenemu delavcu oziroma zdravstvenemu sodelavcu zaradi dela pri drugem izvajalcu zdravstvene dejavnosti ali kot izvajalcu zdravstvene dejavnosti ni onemogočen dnevni in tedenski počitek ter letni dopust.
 
-5. zdravstveni delavec oziroma zdravstveni sodelavec, ki je v tem javnem zavodu zaposlen za krajši delovni čas, ne zavrne predloga delodajalca za zaposlitev za daljši delovni čas,
-
-6. zdravstveni delavec oziroma zdravstveni sodelavec ne zavrne dodatnega usposabljanja, ki je načrtovano glede na plan izobraževanj javnega zavoda,
-
-7. zdravstveni delavec oziroma zdravstveni sodelavec ne zavrača sodelovanja pri uvajanju novih zdravstvenih tehnologij oziroma ne odklanja sodelovanja v raziskovalnih projektih javnega zavoda,
-
-8. zdravstveni delavec oziroma zdravstveni sodelavec neupravičeno ne zavrača oziroma ne sprejme mentorstva pripravnikom oziroma specializantom,
-
-9. zdravstveni delavec oziroma zdravstveni sodelavec ne odklanja nadurnega dela, pripravljenosti, dežurstva, vključevanja v neprekinjeno zdravstveno varstvo in morebitnih drugih oblik dela pri delodajalcu, pri čemer se za delavce, ki sodijo v kategorijo, za katero zakon, ki ureja delovna razmerja, določa posebno varstvo, upošteva zgolj omejitve glede nočnega dela,
-
-10. zdravstvenemu delavcu oziroma zdravstvenemu sodelavcu zaradi dela na podlagi tega soglasja ni onemogočen dnevni in tedenski počitek v skladu z 52.c členom tega zakona ter izraba minimalnega letnega dopusta v skladu z zakonom, ki ureja delovna razmerja.
-
-Delodajalec lahko soglasje iz prvega odstavka tega člena izda ne glede na zahteve in omejitve iz drugega stavka prvega, drugega, tretjega ter 1., 2., 3. in 5. točke četrtega odstavka tega člena za primer opravljanja naslednjih vrst zdravstvenih storitev:
-
-1. neprekinjenega zdravstvenega varstva v drugem javnem zavodu,
-
-2. zdravstvenih storitev pri javnem visokošolskem zavodu s področja zdravstva, če zdravstveni delavec oziroma zdravstveni sodelavec pri tem zavodu opravlja delo kot redni ali izredni profesor, docent ali asistent oziroma v primerljivem raziskovalnem nazivu,
-
-3. zdravstvenih storitev za namen zagotavljanja zdravstvenega varstva na javnih prireditvah in shodih za izvajalce zdravstvene dejavnosti v okviru mreže javne zdravstvene službe ali izven nje,
-
-4. zdravstvenih storitev v okviru mobilnega paliativnega tima, ki se financira iz javnih sredstev,
-
-5. zdravstvenih storitev pri Rdečem križu Slovenije, Javnem zavodu Republike Slovenije za presaditve organov in tkiv – Slovenija transplant, Policiji, v enotah za zaščito, reševanje in pomoč Uprave Republike Slovenije za zaščito in reševanje ter vojaški zdravstveni službi,
-
-6. zdravstvenih storitev v okviru dejavnosti medicine dela, prometa in športa, ki jih ne zagotavlja obvezno zdravstveno zavarovanje, za izvajalce zdravstvene dejavnosti v okviru mreže javne zdravstvene službe ali izven nje,
-
-7. zdravstvenih storitev s področja letalske medicine, ki je urejena s predpisi Evropske unije, v okviru mreže javne zdravstvene službe ali izven nje,
-
-8. za potrebe uvajanja nove zdravstvene tehnologije v drugem javnem zavodu,
-
-9. opravljanje zdravstvenih storitev pri drugem izvajalcu zdravstvene dejavnosti brezplačno oziroma v obliki prostovoljskega dela.
-
-Zdravstveni delavec oziroma zdravstveni sodelavec, ki v enem ali več javnih zavodih skupaj ni zaposlen polni delovni čas, soglasja iz prvega odstavka tega člena za sklenitev podjemne pogodbe ne more pridobiti. Za namen tega odstavka se kot javni zavod šteje tudi drug javni zavod ali javna agencija, katere ustanovitelj je Republika Slovenija, oziroma državni organ. Kadar ima zdravstveni delavec oziroma zdravstveni sodelavec več delodajalcev, soglasje iz prvega odstavka tega člena za delo na podlagi podjemne pogodbe pridobi od vseh delodajalcev.
+Zdravstvenemu delavcu oziroma zdravstvenemu sodelavcu, ki v javnem zavodu ni zaposlen za polni delovni čas, se ne izda soglasja iz prvega odstavka tega člena le, če mu delodajalec predhodno ponudi sklenitev pogodbe o zaposlitvi za polni delovni čas.
 
 Soglasje iz prvega odstavka tega člena vsebuje najmanj:
 
-1. podatke o javnem zavodu, ki daje soglasje,
+- podatke o javnem zavodu, ki daje soglasje,
 
-2. osebno ime, številko, šifro in delovno mesto zdravstvenega delavca oziroma zdravstvenega sodelavca, kateremu se soglasje daje,
+- osebno ime in delovno mesto zdravstvenega delavca oziroma zdravstvenega sodelavca, kateremu se soglasje daje,
 
-3. naziv drugega izvajalca zdravstvene dejavnosti oziroma subjekta iz petega odstavka tega člena, za katerega bo zdravstveni delavec oziroma zdravstveni sodelavec opravljal zdravstvene storitve,
+- naziv drugega izvajalca zdravstvene dejavnosti, v okviru katerega bo zdravstveni delavec oziroma zdravstveni sodelavec opravljal zdravstvene storitve,
 
-4. zdravstvene storitve, ki jih bo zdravstveni delavec oziroma zdravstvenih sodelavec opravljal,
+- zdravstvene storitve, ki jih bo zdravstveni delavec oziroma zdravstveni sodelavec opravljal,
 
-5. čas veljavnosti soglasja,
+- čas veljavnosti soglasja,
 
-6. navedbo pogojev, ki veljajo za zdravstvenega delavca oziroma zdravstvenega sodelavca, iz 3., 4., 5., 6., 7. in 8. točke četrtega odstavka tega člena, obseg (tj. število ur, ki jih zdravstveni delavec oziroma zdravstveni sodelavec lahko izvaja) največje še dopustne dnevne in tedenske obremenjenosti zdravstvenega delavca oziroma zdravstvenega sodelavca z delom pri drugem izvajalcu zdravstvene dejavnosti, upoštevajoč določbe o minimalnem trajanju dnevnega in tedenskega počitka v skladu z 52.c členom tega zakona ter izrabi letnega dopusta,
+- navedbo pogojev, ki veljajo za zdravstvenega delavca oziroma zdravstvenega sodelavca, iz tretje, četrte in pete alineje tretjega odstavka tega člena in
 
-7. število ur na teden, ki jih lahko zdravstveni delavec oziroma zdravstveni sodelavec opravi na podlagi izdanega soglasja.
+- obseg največje še dopustne dnevne in tedenske obremenjenosti zdravstvenega delavca oziroma zdravstvenega sodelavca z delom zunaj javnega zavoda, upoštevajoč določbe o minimalnem trajanju dnevnega in tedenskega počitka ter letnega dopusta.
 
 Izdano soglasje iz prvega odstavka tega člena se prekliče, če:
 
-- se spremenijo okoliščine iz 1. ali 2. točke četrtega odstavka tega člena,
+- se spremenijo okoliščine iz druge alineje tretjega odstavka tega člena,
 
-- zdravstveni delavec oziroma zdravstveni sodelavec ne izpolnjuje pogojev iz drugega, 3., 4., 5., 6., 7., 8. in 9. točke četrtega, šestega in desetega odstavka tega člena,
+- zdravstveni delavec oziroma zdravstveni sodelavec ne izpolnjuje pogojev iz tretje, četrte ali pete alineje tretjega odstavka tega člena,
 
-- zdravstveni delavec oziroma zdravstveni sodelavec krši časovno omejitev opravljanja zdravstvenih storitev največ osem ur na teden oziroma največ 12 mesecev iz tretjega odstavka tega člena,
+- zdravstveni delavec oziroma zdravstveni sodelavec krši časovno omejitev opravljanja zdravstvenih storitev iz drugega odstavka tega člena,
 
 - zdravstveni delavec oziroma zdravstveni sodelavec ne sporoči podatkov v skladu z drugim odstavkom 53.č člena tega zakona.
 
-Zdravstveni delavec oziroma zdravstveni sodelavec, ki mu je bilo soglasje v skladu z drugo, tretjo ali četrto alinejo prejšnjega odstavka preklicano, v šestih mesecih od preklica ne glede na izpolnjevanje pogojev iz tega člena ne more pridobiti novega soglasja iz prvega odstavka tega člena.
-
-Soglasja iz prvega odstavka tega člena ni mogoče izdati zdravstvenemu delavcu oziroma zdravstvenemu sodelavcu, ki pri javnem zavodu dela krajši delovni čas v skladu s predpisi o pokojninskem in invalidskem zavarovanju, zdravstvenem zavarovanju ali starševskem varstvu oziroma zaradi potreb usklajevanja poklicnega in zasebnega življenja.
-
 ##### 53.c člen
 
-Javni zavod lahko za opravljanje zdravstvenih storitev sklene podjemno pogodbo z zdravstvenim delavcem oziroma zdravstvenim sodelavcem, ki ne posluje kot samostojni podjetnik posameznik, če:
+Javni zavod lahko za opravljanje zdravstvenih storitev sklene podjemno pogodbo ali drugo pogodbo civilnega prava (v nadaljnjem besedilu: podjemna pogodba) z zdravstvenim delavcem oziroma zdravstvenim sodelavcem, če je tovrstno opravljanje zdravstvenih storitev za javni zavod ekonomsko smotrnejše in če:
 
-- je takšno opravljanje zdravstvenih storitev za javni zavod učinkovitejše, kar javni zavod izkazuje s podatki dnevne delovne obremenjenosti zdravstvenih delavcev oziroma zdravstvenih sodelavcev in analize materialnih stroškov po vrstah zdravstvenih dejavnosti,
+- za opravljanje zdravstvenih storitev, ki so predmet pogodbe, ni mogoče skleniti pogodbe o zaposlitvi zaradi občasne narave teh storitev ali njihovega manjšega obsega, ali
 
-- je takšno opravljanje zdravstvenih storitev potrebno z vidika zagotavljanja dostopnosti do zdravstvenih storitev in
+- gre za enkratno povečanje programa zdravstvenih storitev javnega zavoda za potrebe obveznega zdravstvenega zavarovanja, ali
 
-- za opravljanje zdravstvenih storitev, ki so predmet pogodbe, ni mogoče skleniti pogodbe o zaposlitvi zaradi občasne narave teh storitev ali ni razpoložljivega ustreznega kadra ali gre za nadomeščanje začasno odsotnih zdravstvenih delavcev oziroma zdravstvenih sodelavcev javnega zavoda.
+- javni zavod z obstoječimi kadrovskimi zmogljivostmi ne more zagotoviti pogodbenih obveznosti do Zavoda za zdravstveno zavarovanje Slovenije.
 
-Zdravstveni delavec oziroma zdravstveni sodelavec iz prejšnjega člena pred sklenitvijo podjemne pogodbe predloži veljavno soglasje iz prejšnjega člena.
+Zdravstveni delavec oziroma zdravstveni sodelavec iz prvega odstavka prejšnjega člena pred sklenitvijo podjemne pogodbe predloži veljavno soglasje za delo pri drugem javnem zavodu oziroma pri drugi pravni ali fizični osebi, ki opravlja zdravstveno dejavnost.
 
-Podjemna pogodba, ki ni pravna podlaga za opravljanje tržne dejavnosti, se lahko sklene za največ 12 mesecev in vsebuje najmanj določbe o:
+Podjemna pogodba se lahko sklene za največ 12 mesecev in vsebuje najmanj naslednje določbe:
 
-1. vrstah in obsegu zdravstvenih storitev, ki jih bo zdravstveni delavec oziroma zdravstveni sodelavec opravljal na podlagi podjemne pogodbe,
+- o vrstah in obsegu zdravstvenih storitev, ki jih bo zdravstveni delavec oziroma zdravstveni sodelavec opravljal na podlagi podjemne pogodbe,
 
-2. času, v katerem bo zdravstveni delavec oziroma zdravstveni sodelavec opravljal zdravstvene storitve na podlagi podjemne pogodbe, ob upoštevanju dnevnega in tedenskega počitka v skladu z 52.c členom tega zakona ter letnega dopusta, največje dovoljeno število ur, ki jih zdravstveni delavec lahko opravi na podlagi podjemne pogodbe dnevno in tedensko,
+- o času, v katerem bo zdravstveni delavec oziroma zdravstveni sodelavec opravljal zdravstvene storitve na podlagi podjemne pogodbe, ob upoštevanju dnevnega in tedenskega počitka ter letnega dopusta,
 
-3. plačilu za opravljene zdravstvene storitve,
+- ocena ur, ki se bodo opravile na podlagi podjemne pogodbe,
 
-4. zavarovanju poklicne odgovornosti, ki je obveznost javnega zavoda kot naročnika zdravstvenih storitev,
+- o plačilu za opravljene zdravstvene storitve,
 
-5. roku za opravo zdravstvenih storitev,
+- o zavarovanju poklicne odgovornosti,
 
-6. neprenosljivosti opravljanja zdravstvenih storitev na tretjo osebo,
+- o roku za opravo zdravstvenih storitev,
 
-7. možnosti predčasnega prenehanja.
+- o javnem zavodu, za katerega bo zdravstveni delavec opravljal zdravstvene storitve na podlagi podjemne pogodbe,
 
-Pred sklenitvijo podjemne pogodbe javni zavod opravi analizo, s katero dokaže upravičenost sklenitve podjemne pogodbe, pri čemer upošteva vse vidike, povezane z opravljanjem zdravstvenih storitev, za katere se podjemna pogodba sklepa. Šteje se, da je podjemna pogodba upravičena, če iz podatkov o dnevni delovni obremenitvi zdravstvenih delavcev oziroma zdravstvenih sodelavcev in podatkovne analize stroškov po vrstah zdravstvenih dejavnosti izhaja, da ni mogoče skleniti pogodbe o zaposlitvi za polni ali krajši delovni čas ali za dopolnilno delo in konkretna podjemna pogodba javnemu zavodu prinaša korist z vidika časa, strokovnosti, kakovosti in varnosti zdravstvene obravnave oziroma zdravstvenih storitev, ki so predmet pogodbe. Podrobnejša merila za določitev višine plačila za opravljanje zdravstvenih storitev po podjemni pogodbi določi minister, pristojen za zdravje.
+- o tem, da opravljanja zdravstvenih storitev ni mogoče prenesti na tretjo osebo,
+
+- o možnosti predčasnega prenehanja.
+
+Pred sklenitvijo podjemne pogodbe javni zavod opravi analizo, s katero dokaže stroškovno upravičenost sklenitve podjemne pogodbe, pri čemer upošteva vse stroške, povezane z opravljanjem zdravstvenih storitev, za katere se podjemna pogodba sklepa. Podrobnejša merila za določitev višine plačila opravljanja zdravstvenih storitev po podjemni pogodbi določi minister, pristojen za zdravje.
 
 Po preteku obdobja iz tretjega odstavka tega člena se lahko z istim zdravstvenim delavcem oziroma zdravstvenim sodelavcem sklene nova podjemna pogodba v skladu s pogoji iz tega člena.
 
-Sklepanje podjemne pogodbe za opravljanje zdravstvenih storitev z lastnim zaposlenim zdravstvenim delavcem oziroma zdravstvenim sodelavcem ni dovoljeno, razen če gre za opravljanje zdravstvenih storitev v okviru državnih presejalnih programov in drugih posebnih programov, ki jih s sklepom, upoštevajoč dostopnost do zdravstvenih storitev ter izvajanje storitev v okviru tržne dejavnosti in javne službe, ki jih ne zagotavlja obvezno zdravstveno zavarovanje ali proračun Republike Slovenije, določi minister, pristojen za zdravje, in je zagotovljen vir financiranja. Pogoji, ki se nanašajo na sklepanje podjemne pogodbe z drugim zdravstvenim delavcem oziroma zdravstvenim sodelavcem (prvi, tretji in četrti odstavek tega člena) in za izdajo soglasja za delo pri drugem izvajalcu zdravstvene dejavnosti (3., 5. in 6. točka četrtega odstavka prejšnjega člena), veljajo tudi za primer sklepanja podjemne pogodbe z lastnim zaposlenim zdravstvenim delavcem oziroma zdravstvenim sodelavcem. Pri določanju obsega oziroma števila ur tedensko opravljenega dela na podlagi podjemne pogodbe pri lastnem delodajalcu se upošteva zahteve glede minimalnega počitka, ki jih določa 52.c člen tega zakona, in možnost izrabe letnega dopusta.
+Sklepanje podjemne pogodbe za opravljanje zdravstvenih storitev z lastnim zaposlenim zdravstvenim delavcem oziroma zdravstvenim sodelavcem ni dovoljeno, razen če gre za opravljanje zdravstvenih storitev v okviru državnih presejalnih programov in drugih posebnih programov, ki jih s sklepom, upoštevajoč dostopnost do zdravstvenih storitev ter izvajanje storitev v okviru tržne dejavnosti in javne službe, ki jih ne zagotavlja obvezno zdravstveno zavarovanje ali proračun Republike Slovenije, določi minister, pristojen za zdravje, in je zagotovljen vir financiranja. Pogoji, ki se nanašajo na sklepanje podjemne pogodbe z drugim zdravstvenim delavcem oziroma zdravstvenim sodelavcem, veljajo tudi za primer sklepanja podjemne pogodbe z lastnim zaposlenim zdravstvenim delavcem oziroma zdravstvenim sodelavcem.
+
+Javni zavodi se lahko z drugim izvajalcem zdravstvene dejavnosti pogodbeno dogovorijo o opravljanju zdravstvenih storitev.
 
 ##### 53.č člen
 

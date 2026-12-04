@@ -36,20 +36,21 @@ Cilji projekta:
     └── <polno-ime>-<KRATICA>.md   # Prečiščeno besedilo zakona z YAML metapodatki
 ```
 
-## Kazalo zakonov na veji `main`
+## Kazalo zakonov
 
-| Kratica | Polno ime zakona | PISRS (NPB) | Status na `main` | Zadnji PR / analiza |
+| Kratica | Polno ime zakona | PISRS / oznaka | Status | Zadnji PR / analiza |
 |---|---|---|---|---|
-| [ZDDV-1](zakoni/zakon-o-davku-na-dodano-vrednost-ZDDV-1.md) | Zakon o davku na dodano vrednost | `ZAKO4701` (NPB 20) | Veljaven predpis | — |
-| [ZDIUPZ](zakoni/zakon-o-dodatnih-interventnih-ukrepih-na-podrocju-zdravstva-ZDIUPZ.md) | Zakon o dodatnih interventnih ukrepih na področju zdravstva | `ZAKO9338` (NPB 1) | Veljaven predpis | — |
-| [ZDoh-2](zakoni/zakon-o-dohodnini-ZDoh-2.md) | Zakon o dohodnini | `ZAKO4697` (NPB 36) | Veljaven predpis | — |
-| [ZDOsk-1](zakoni/zakon-o-dolgotrajni-oskrbi-ZDOsk-1.md) | Zakon o dolgotrajni oskrbi | `ZAKO8819` (NPB 2) | Veljaven predpis | — |
-| [ZDR-1](zakoni/zakon-o-delovnih-razmerjih-ZDR-1.md) | Zakon o delovnih razmerjih | `ZAKO5944` (NPB 14) | Veljaven predpis | — |
-| [ZPIZ-2](zakoni/zakon-o-pokojninskem-in-invalidskem-zavarovanju-ZPIZ-2.md) | Zakon o pokojninskem in invalidskem zavarovanju | `ZAKO6280` (NPB 27) | Veljaven predpis | — |
-| [ZPSV](zakoni/zakon-o-prispevkih-za-socialno-varnost-ZPSV.md) | Zakon o prispevkih za socialno varnost | `ZAKO984` (NPB 14) | Veljaven predpis | — |
-| [ZPZR](zakoni/zakon-o-pravici-do-zimskega-regresa-ter-prenovi-ugotavljanja-davcne-osnove-z-upostevanjem-normiranih-odhodkov-ZPZR.md) | Zakon o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov | `ZAKO9359` (NPB 1) | Veljaven predpis | — |
-| [ZZDej](zakoni/zakon-o-zdravstveni-dejavnosti-ZZDej.md) | Zakon o zdravstveni dejavnosti | `ZAKO214` (NPB 36) | Veljaven predpis | — |
-| [ZZVZZ](zakoni/zakon-o-zdravstvenem-varstvu-in-zdravstvenem-zavarovanju-ZZVZZ.md) | Zakon o zdravstvenem varstvu in zdravstvenem zavarovanju | `ZAKO213` (NPB 42) | Veljaven predpis | — |
+| [ZDDV-1](zakoni/zakon-o-davku-na-dodano-vrednost-ZDDV-1.md) | Zakon o davku na dodano vrednost | `ZAKO4701` (NPB 20 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZDIUPZ](zakoni/zakon-o-dodatnih-interventnih-ukrepih-na-podrocju-zdravstva-ZDIUPZ.md) | Zakon o dodatnih interventnih ukrepih na področju zdravstva | `ZAKO9338` (NPB 1 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZDoh-2](zakoni/zakon-o-dohodnini-ZDoh-2.md) | Zakon o dohodnini | `ZAKO4697` (NPB 36 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZDOsk-1](zakoni/zakon-o-dolgotrajni-oskrbi-ZDOsk-1.md) | Zakon o dolgotrajni oskrbi | `ZAKO8819` (NPB 2 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZDR-1](zakoni/zakon-o-delovnih-razmerjih-ZDR-1.md) | Zakon o delovnih razmerjih | `ZAKO5944` (NPB 14 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZIURS](zakoni/zakon-o-interventnih-ukrepih-za-razvoj-slovenije-ZIURS.md) | Zakon o interventnih ukrepih za razvoj Slovenije | `EPA 15-X` | Sprejet v DZ (11. 5. 2026); referendum 6. 12. 2026 | PR #1 |
+| [ZPIZ-2](zakoni/zakon-o-pokojninskem-in-invalidskem-zavarovanju-ZPIZ-2.md) | Zakon o pokojninskem in invalidskem zavarovanju | `ZAKO6280` (NPB 27 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZPSV](zakoni/zakon-o-prispevkih-za-socialno-varnost-ZPSV.md) | Zakon o prispevkih za socialno varnost | `ZAKO984` (NPB 14 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZPZR](zakoni/zakon-o-pravici-do-zimskega-regresa-ter-prenovi-ugotavljanja-davcne-osnove-z-upostevanjem-normiranih-odhodkov-ZPZR.md) | Zakon o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov | `ZAKO9359` (NPB 1 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZZDej](zakoni/zakon-o-zdravstveni-dejavnosti-ZZDej.md) | Zakon o zdravstveni dejavnosti | `ZAKO214` (NPB 36 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
+| [ZZVZZ](zakoni/zakon-o-zdravstvenem-varstvu-in-zdravstvenem-zavarovanju-ZZVZZ.md) | Zakon o zdravstvenem varstvu in zdravstvenem zavarovanju | `ZAKO213` (NPB 42 + ZIURS) | Spremenjen z ZIURS (pred referendumom) | PR #1 |
 
 ## Razprava, pripombe in predlogi
 
